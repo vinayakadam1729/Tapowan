@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgGs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="95" fill="url(#bgGs)" stroke="#10b981" stroke-width="4"/>
+  <!-- Hair -->
+  <path d="M68 70 C68 45 132 45 132 70 C125 55 110 50 100 50 C85 50 72 58 68 70 Z" fill="#334155"/>
+  <!-- Face -->
+  <circle cx="100" cy="80" r="32" fill="#fed7aa"/>
+  <!-- Glasses -->
+  <rect x="80" y="72" width="16" height="12" rx="3" stroke="#0f172a" stroke-width="2" fill="none"/>
+  <rect x="104" y="72" width="16" height="12" rx="3" stroke="#0f172a" stroke-width="2" fill="none"/>
+  <line x1="96" y1="78" x2="104" y2="78" stroke="#0f172a" stroke-width="2"/>
+  <!-- Eyes -->
+  <circle cx="88" cy="78" r="2" fill="#0f172a"/>
+  <circle cx="112" cy="78" r="2" fill="#0f172a"/>
+  <!-- Smile -->
+  <path d="M92 98 Q100 104 108 98" stroke="#b45309" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Formal Shirt & Collar -->
+  <path d="M50 185 C50 135 75 120 100 120 C125 120 150 135 150 185 Z" fill="#0284c7"/>
+  <!-- Collar -->
+  <polygon points="100,135 85,120 100,125" fill="#f8fafc"/>
+  <polygon points="100,135 115,120 100,125" fill="#f8fafc"/>
+  <line x1="100" y1="135" x2="100" y2="185" stroke="#f8fafc" stroke-width="3"/>
+  <!-- ID Badge Lanyard -->
+  <path d="M80 120 L94 150 M120 120 L106 150" stroke="#f59e0b" stroke-width="2.5"/>
+  <rect x="92" y="150" width="16" height="22" rx="2" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+</svg>

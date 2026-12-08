@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgSarp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="95" fill="url(#bgSarp)" stroke="#f59e0b" stroke-width="4"/>
+  <!-- Woman Silhouette / Dignified Leader (Sarpanch) -->
+  <!-- Hair bun -->
+  <circle cx="100" cy="65" r="42" fill="#1e293b"/>
+  <!-- Face -->
+  <circle cx="100" cy="80" r="32" fill="#fed7aa"/>
+  <!-- Hair drape -->
+  <path d="M68 85 C68 55 132 55 132 85 C122 70 78 70 68 85 Z" fill="#1e293b"/>
+  <!-- Bindi -->
+  <circle cx="100" cy="74" r="3.5" fill="#dc2626"/>
+  <!-- Eyes -->
+  <ellipse cx="88" cy="82" rx="3.5" ry="2" fill="#0f172a"/>
+  <ellipse cx="112" cy="82" rx="3.5" ry="2" fill="#0f172a"/>
+  <!-- Smile -->
+  <path d="M92 95 Q100 102 108 95" stroke="#b45309" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Traditional Saree & Pallu with tricolor border -->
+  <path d="M50 185 C50 135 75 120 100 120 C125 120 150 135 150 185 Z" fill="#dc2626"/>
+  <!-- Pallu drape -->
+  <path d="M60 185 L95 125 L115 125 L75 185 Z" fill="#f59e0b"/>
+  <!-- Gold necklace -->
+  <path d="M86 118 Q100 132 114 118" stroke="#f59e0b" stroke-width="3" fill="none"/>
+</svg>

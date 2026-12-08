@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <linearGradient id="tricolor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF9933"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#138808"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Ring -->
+  <circle cx="60" cy="60" r="56" fill="#0d2b45" stroke="#f59e0b" stroke-width="4"/>
+  <circle cx="60" cy="60" r="50" fill="none" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="3,3"/>
+  
+  <!-- Tricolor ring accent -->
+  <circle cx="60" cy="60" r="46" fill="#133e66" />
+  
+  <!-- Ashoka Chakra Spokes in subtle background -->
+  <g opacity="0.25" stroke="#ffffff" stroke-width="1">
+    <line x1="60" y1="20" x2="60" y2="100" />
+    <line x1="20" y1="60" x2="100" y2="60" />
+    <line x1="32" y1="32" x2="88" y2="88" />
+    <line x1="32" y1="88" x2="88" y2="32" />
+  </g>
+  
+  <!-- Banyan Tree / Panchayat Tree Motif -->
+  <!-- Tree Canopy -->
+  <path d="M60 26 C48 26 40 34 40 44 C34 44 30 50 32 56 C34 62 40 64 45 64 C47 68 52 70 60 70 C68 70 73 68 75 64 C80 64 86 62 88 56 C90 50 86 44 80 44 C80 34 72 26 60 26 Z" fill="#22c55e" stroke="#16a34a" stroke-width="1.5"/>
+  <circle cx="48" cy="40" r="8" fill="#15803d" opacity="0.6"/>
+  <circle cx="72" cy="40" r="8" fill="#15803d" opacity="0.6"/>
+  <circle cx="60" cy="36" r="10" fill="#4ade80" opacity="0.4"/>
+  
+  <!-- Tree Trunk -->
+  <path d="M57 60 L57 82 L53 88 L51 90 L69 90 L67 88 L63 82 L63 60 Z" fill="#b45309" stroke="#78350f" stroke-width="1"/>
+  <!-- Roots & Base Platform -->
+  <path d="M42 90 Q60 86 78 90" stroke="#f59e0b" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+  <!-- Hands / Support Motif -->
+  <path d="M35 78 C40 84 50 88 60 88 C70 88 80 84 85 78" stroke="#ffffff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Sun Rays on Top -->
+  <path d="M60 18 L60 22 M50 20 L52 24 M70 20 L68 24" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Text Arc Placeholder / Stars -->
+  <circle cx="22" cy="60" r="2.5" fill="#f59e0b"/>
+  <circle cx="98" cy="60" r="2.5" fill="#f59e0b"/>
+  <circle cx="60" cy="100" r="2" fill="#22c55e"/>
+</svg>

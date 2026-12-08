@@ -1,0 +1,2920 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ग्रामपंचायत तपोवन | अधिकृत ई-प्रशासन पोर्टल | Gram Panchayat Tapowan</title>
+  <meta name="description" content="ग्रामपंचायत तपोवन अधिकृत संकेतस्थळ - नागरी सेवा, शासकीय योजना, विकासकामे, कर भरणा आणि जनहित लाभार्थी माहिती.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/emblem.svg">
+  
+  <!-- Google Fonts: Mukta & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css?v=20261209">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       TOP GOV BAR & ACCESSIBILITY STRIP
+       ========================================================================== -->
+  <div class="gov-top-bar">
+    <div class="container">
+      <div class="gov-initiative-tags">
+        <span data-i18n="govInitiative">महाराष्ट्र शासन | जिल्हा परिषद व पंचायत समिती संलग्न</span>
+        <span class="gov-tag" data-i18n="digitalIndia">🇮🇳 डिजिटल भारत</span>
+        <span class="gov-tag" data-i18n="aapleSarkar">🏛️ आपले सरकार</span>
+        <span class="gov-tag" data-i18n="swachhBharat">🌱 स्वच्छ भारत</span>
+      </div>
+      <div class="gov-tools">
+        <div class="accessibility-buttons">
+          <button class="acc-btn" id="fontDec" title="Decrease Font">A-</button>
+          <button class="acc-btn" id="fontNorm" title="Default Font">A</button>
+          <button class="acc-btn" id="fontInc" title="Increase Font">A+</button>
+        </div>
+        <button class="contrast-toggle-btn" id="contrastToggle" title="Toggle High Contrast">
+          🌓 <span data-i18n="contrastBtn">कॉन्ट्रास्ट</span>
+        </button>
+        <button class="lang-switch-btn" id="langSwitchBtn">
+          🌐 English
+        </button>
+        <button class="admin-toggle-btn" id="adminModeToggleBtn" title="प्रशासन व संपादन पॅनल">
+          ⚙️ संपादन (Edit)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       HEADER & BRANDING
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-main-row">
+        <div class="brand-wrapper">
+          <img src="assets/images/emblem.svg" alt="ग्रामपंचायत तपोवन मुद्रा" class="brand-logo-img">
+          <div class="brand-titles">
+            <h1 data-i18n="panchayatName">ग्रामपंचायत तपोवन</h1>
+            <p data-i18n="panchayatSub">तालुका व जिल्हा प्रशासन • महाराष्ट्र शासन</p>
+            <div class="gov-sub" data-i18n="panchayatTagline">आदर्श, डिजिटल व पर्यावरणपूरक स्मार्ट ग्राम</div>
+          </div>
+        </div>
+
+        <div class="header-right-badges">
+          <div class="national-emblem-badge">
+            <span>🏅 ISO 9001:2015 प्रमाणित ग्रामपंचायत</span>
+          </div>
+          <a href="tel:108" class="emergency-pill-btn" data-i18n="emergencyBtn">
+            🚨 तातडीची मदत: १०८ / ११२
+          </a>
+        </div>
+      </div>
+
+      <!-- Main Navigation Menu -->
+      <nav class="main-navigation">
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Menu">
+          ☰
+        </button>
+        <ul class="nav-links-list" id="navLinksList">
+          <li class="nav-link-item"><a href="#home" class="active" data-i18n="navHome">मुख्यपृष्ठ</a></li>
+          <li class="nav-link-item"><a href="#about" data-i18n="navAbout">गाव परिचय</a></li>
+          <li class="nav-link-item"><a href="#services" data-i18n="navServices">नागरी सेवा</a></li>
+          <li class="nav-link-item nav-dropdown-item">
+            <a href="#yojna" class="nav-dropdown-toggle" data-i18n="navYojna">शासकीय योजना ▾</a>
+            <div class="nav-dropdown-menu">
+              <div class="dropdown-header">महत्त्वाचे योजना पोर्टल्स (Official Portals):</div>
+              <a href="https://mksp.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>🌾 महिला शेतकरी (MKSP)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://mahadbt.maharashtra.gov.in/farmer/login/login" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>🚜 महाडीबीटी शेतकरी लॉगिन (MahaDBT)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://agristack.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>📲 अॅग्रीस्टॅक (AgriStack)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://digitalseva.csc.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>💻 सीएससी (CSC Digital Seva)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://mahabocw.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>👷 महाबीओसीडब्ल्यू (MahaBOCW कामगार)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://beneficiary.nha.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>🏥 आयुष्मान भारत (PM-JAY / ABHA)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://mahabms.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>🏗️ महाबीएमएस (MahaBMS)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://bhulekh.mahabhumi.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>📜 महाभूलेख (७/१२ व ८-अ)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://rcms.mahafood.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>🍚 आरसीएमएस (RCMS रेशन कार्ड)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://aaplesarkar.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>🏛️ महाऑनलाइन (आपले सरकार)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>💳 पॅन कार्ड सेवा (PAN Services)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://sarkarivigyapan.com/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>📢 सरकारी विज्ञापन (Sarkari Vigyapan)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>🏛️ महाराष्ट्र शासन (Maha Gov)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>🇮🇳 भारत सरकार (India.gov.in)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://egramswaraj.gov.in/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>🏡 ई-ग्रामस्वराज (eGramSwaraj)</span> <span class="ext-icon">↗</span>
+              </a>
+              <a href="https://filing.ecourts.gov.in/pdedev/" target="_blank" rel="noopener noreferrer" class="nav-dropdown-link">
+                <span>⚖️ ई-कोर्ट्स फायलिंग (e-Courts Filing)</span> <span class="ext-icon">↗</span>
+              </a>
+              <div class="dropdown-footer">
+                <a href="#yojna" class="dropdown-see-all">सर्व योजना व पोर्टल्स पहा →</a>
+              </div>
+            </div>
+          </li>
+          <li class="nav-link-item"><a href="#works" data-i18n="navWorks">विकासकामे</a></li>
+          <li class="nav-link-item"><a href="#grievance" data-i18n="navGrievance">तक्रार निवारण</a></li>
+          <li class="nav-link-item"><a href="#notices" data-i18n="navNotices">सूचना व नमुने</a></li>
+          <li class="nav-link-item"><a href="#contact" data-i18n="navContact">संपर्क</a></li>
+          <li class="nav-link-item"><a href="javascript:void(0)" id="navAdminLink" style="color:var(--saffron-dark); font-weight:700;">⚙️ संपादन</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Live Announcement Ticker -->
+    <div class="announcement-ticker-wrap">
+      <div class="container" style="display: flex; align-items: center;">
+        <span class="ticker-label" data-i18n="tickerLabel">नवीन सूचना</span>
+        <div class="ticker-content">
+          <div class="ticker-text" data-i18n="tickerMsg">
+            📢 नवीन: आगामी ग्रामसभा शुक्रवार, दिनांक १५ रोजी सकाळी ११ वाजता ग्रामपंचायत भवनात आयोजित • प्रधानमंत्री आवास योजना (ग्रामीण) नवीन मंजूर यादी प्रसिद्ध • घरपट्टी व पाणीपट्टी वेळेत भरून १०% सवलत मिळवा!
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO BANNER
+       ========================================================================== -->
+  <section class="hero-section" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text-content">
+          <div class="hero-badge-pill" data-i18n="heroBadge">
+            🏆 महाराष्ट्र शासनातर्फे 'स्मार्ट ग्राम' पुरस्कार प्राप्त
+          </div>
+          <h2 class="hero-heading" data-i18n="heroHeading">
+            आपले स्वागत आहे <span>तपोवन ग्रामपंचायत</span> पोर्टलवर
+          </h2>
+          <p class="hero-subheading" data-i18n="heroSub">
+            डिजिटल, समृद्ध आणि पारदर्शक कारभारासाठी कटिबद्ध. गावातील सर्व नागरी सेवा, शासकीय योजना, विकासकामे आणि लोककल्याणकारी योजनांची संपूर्ण माहिती एकाच ठिकाणी.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary" data-i18n="heroBtnApply">दाखल्यासाठी अर्ज करा</a>
+            <a href="#yojna" class="btn btn-secondary" data-i18n="heroBtnYojna">योजनांची माहिती पहा</a>
+            <a href="#benefits" class="btn btn-secondary" data-i18n="heroBtnTax">घरपट्टी कॅल्क्युलेटर</a>
+            <a href="#grievance" class="btn btn-green" data-i18n="heroBtnGrievance">तक्रार नोंदवा</a>
+          </div>
+
+          <!-- Hero Key Statistics -->
+          <div class="hero-stats-row">
+            <div class="stat-item">
+              <div class="stat-number">४,८५०+</div>
+              <div class="stat-label" data-i18n="statPop">लोकसंख्या</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">७</div>
+              <div class="stat-label" data-i18n="statWards">प्रभाग (Wards)</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">१००%</div>
+              <div class="stat-label" data-i18n="statWater">हर घर जल नळ जोडणी</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">१४+</div>
+              <div class="stat-label" data-i18n="statSchemes">सक्रिय शासकीय योजना</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-col">
+          <div class="hero-visual-card">
+            <img src="assets/images/hero-village.svg" alt="तपोवन गाव सुंदर देखावा" class="hero-visual-img">
+            <div class="hero-floating-badge">
+              <div class="badge-icon">🌿</div>
+              <div class="badge-text">
+                <h4>हरित व हागणदारीमुक्त गाव</h4>
+                <p>ODF Plus Model Panchayat</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       QUICK ACTION STRIP
+       ========================================================================== -->
+  <div class="container">
+    <div class="quick-action-strip">
+      <div class="quick-action-grid">
+        <a href="#services" class="quick-action-card">
+          <div class="quick-icon-box bg-orange-soft">📜</div>
+          <div class="quick-action-info">
+            <h4 data-i18n="qa1Title">नागरी दाखले अर्ज</h4>
+            <p data-i18n="qa1Sub">जन्म, मृत्यू, रहिवासी दाखला</p>
+          </div>
+        </a>
+        <a href="#yojna" class="quick-action-card">
+          <div class="quick-icon-box bg-blue-soft">🏛️</div>
+          <div class="quick-action-info">
+            <h4 data-i18n="qa2Title">शासकीय योजना</h4>
+            <p data-i18n="qa2Sub">घरकुल, लाडकी बहीण, शेती</p>
+          </div>
+        </a>
+        <a href="#works" class="quick-action-card">
+          <div class="quick-icon-box bg-green-soft">🏗️</div>
+          <div class="quick-action-info">
+            <h4 data-i18n="qa3Title">विकासकामे माहिती</h4>
+            <p data-i18n="qa3Sub">मंजूर निधी व प्रगती अहवाल</p>
+          </div>
+        </a>
+        <a href="#grievance" class="quick-action-card">
+          <div class="quick-icon-box bg-purple-soft">📢</div>
+          <div class="quick-action-info">
+            <h4 data-i18n="qa4Title">तक्रार निवारण कक्ष</h4>
+            <p data-i18n="qa4Sub">ऑनलाइन समस्या नोंदवा</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       ABOUT & LEADERSHIP SECTION
+       ========================================================================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="secAboutTag">प्रशासन व नेतृत्व</span>
+        <h2 class="section-title" data-i18n="secAboutTitle">गाव कारभारी व प्रशासन मंडळ</h2>
+        <p class="section-subtitle" data-i18n="secAboutSub">
+          लोकप्रतिनिधी आणि प्रशासकीय अधिकारी यांच्या समन्वयातून तपोवन गावाचा सर्वांगीण विकास
+        </p>
+        <div style="margin-top: 0.75rem;">
+          <button class="btn btn-sm btn-outline-primary admin-inline-btn" id="btnSectionEditLeaders">
+            ✏️ पदाधिकारी संपादित करा / नवीन सदस्य जोडा
+          </button>
+        </div>
+      </div>
+
+      <div class="leadership-grid" id="leadershipGridContainer">
+        <!-- Sarpanch -->
+        <div class="leader-card">
+          <div class="leader-photo-wrap">
+            <img src="assets/images/sarpanch.svg" alt="सरपंच" class="leader-photo-img">
+          </div>
+          <span class="leader-role" data-i18n="sarpanchRole">सरपंच</span>
+          <h3 data-i18n="sarpanchName">श्रीमती सुनिताताई रमेश देशमुख</h3>
+          <p class="leader-desc" data-i18n="sarpanchDesc">
+            गावातील प्रत्येक घटकाचा विकास, महिला सबलीकरण आणि डिजिटल पारदर्शकता हेच आमचे प्रमुख ध्येय आहे.
+          </p>
+          <div class="leader-contact-links">
+            <a href="tel:9822001122" class="leader-phone-pill">📞 ९८२२००११२२</a>
+          </div>
+        </div>
+
+        <!-- Up-Sarpanch -->
+        <div class="leader-card">
+          <div class="leader-photo-wrap">
+            <img src="assets/images/upsarpanch.svg" alt="उपसरपंच" class="leader-photo-img">
+          </div>
+          <span class="leader-role" data-i18n="upsarpanchRole">उपसरपंच</span>
+          <h3 data-i18n="upsarpanchName">श्री. गजानन भास्करराव पाटील</h3>
+          <p class="leader-desc" data-i18n="upsarpanchDesc">
+            पायाभूत सुविधा, रस्ते, पाणी आणि स्वच्छतेमध्ये तपोवनला महाराष्ट्रात अव्वल बनवण्यासाठी आम्ही कटिबद्ध आहोत.
+          </p>
+          <div class="leader-contact-links">
+            <a href="tel:9822003344" class="leader-phone-pill">📞 ९८२२००३३४४</a>
+          </div>
+        </div>
+
+        <!-- Gram Sevak -->
+        <div class="leader-card">
+          <div class="leader-photo-wrap">
+            <img src="assets/images/gramsevak.svg" alt="ग्रामसेवक" class="leader-photo-img">
+          </div>
+          <span class="leader-role" data-i18n="gramsevakRole">ग्रामविकास अधिकारी (ग्रामसेवक)</span>
+          <h3 data-i18n="gramsevakName">श्री. विजय के. मोरे</h3>
+          <p class="leader-desc" data-i18n="gramsevakDesc">
+            नागरिकांना वेळेत सर्व शासकीय सेवा व दाखले उपलब्ध करून देणे आणि योजनांचा लाभ तळागाळापर्यंत पोहोचवणे.
+          </p>
+          <div class="leader-contact-links">
+            <a href="tel:9822005566" class="leader-phone-pill">📞 ९८२२००५५६६</a>
+          </div>
+        </div>
+
+        <!-- Talathi -->
+        <div class="leader-card">
+          <div class="leader-photo-wrap">
+            <img src="assets/images/talathi.svg" alt="तलाठी" class="leader-photo-img">
+          </div>
+          <span class="leader-role" data-i18n="talathiRole">तलाठी (सज्जा तपोवन)</span>
+          <h3 data-i18n="talathiName">श्री. आनंद आर. कांबळे</h3>
+          <p class="leader-desc" data-i18n="talathiDesc">
+            जमीन महसूल, ७/१२ व ८-अ नोंदी, फेरफार आणि नैसर्गिक आपत्ती पंचनामे यांचे तत्पर व्यवस्थापन.
+          </p>
+          <div class="leader-contact-links">
+            <a href="tel:9822007788" class="leader-phone-pill">📞 ९८२२००७७८८</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Village Facts Highlight Card -->
+      <div class="village-highlights-card">
+        <div class="highlights-content">
+          <h3>तपोवन गाव एक दृष्टिक्षेप (About Village)</h3>
+          <p>
+            तपोवन हे निसर्गरम्य आणि प्रगतीशील गाव असून, गावामध्ये १००% साक्षरता, सौरऊर्जेचा वापर, भूमिगत सांडपाणी व्यवस्था आणि शुद्ध पिण्याच्या पाण्यासाठी आरओ वॉटर एटीएमची सोय आहे. पर्यावरण रक्षण, वृक्षारोपण आणि जलसंधारणात गावाने उल्लेखनीय यश मिळवले आहे.
+          </p>
+          <div class="highlights-badges">
+            <span class="badge-item">🌲 ५,०००+ वृक्षारोपण</span>
+            <span class="badge-item">💧 १५ वा वित्त आयोग पुरस्कार</span>
+            <span class="badge-item">🏫 डिजिटल प्राथमिक शाळा</span>
+            <span class="badge-item">⚡ १००% सौर पथदिवे</span>
+          </div>
+        </div>
+        <div class="highlights-grid-facts">
+          <div class="fact-box">
+            <h4>भौगोलिक क्षेत्रफळ</h4>
+            <p>१,२४० हेक्टर</p>
+          </div>
+          <div class="fact-box">
+            <h4>एकूण कुटुंबे</h4>
+            <p>९४० कुटुंबे</p>
+          </div>
+          <div class="fact-box">
+            <h4>साक्षरता दर</h4>
+            <p>९६.५%</p>
+          </div>
+          <div class="fact-box">
+            <h4>आरोग्य उपकेंद्र</h4>
+            <p>२४ तास कार्यरत</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CITIZEN SERVICES SECTION (नागरी सेवा)
+       ========================================================================== -->
+  <section class="section section-bg-alt" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="secServicesTag">ई-ग्रामपंचायत सेवा</span>
+        <h2 class="section-title" data-i18n="secServicesTitle">सर्व नागरी सेवा व ऑनलाइन दाखले</h2>
+        <p class="section-subtitle" data-i18n="secServicesSub">
+          घरबसल्या ग्रामपंचायतीचे सर्व अधिकृत दाखले, नमुने व ना-हरकत प्रमाणपत्रांसाठी अर्ज करा व स्थिती तपासा.
+        </p>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="services-tabs-nav">
+        <button class="tab-btn service-tab-btn active" data-filter="all" data-i18n="tabAll">सर्व सेवा</button>
+        <button class="tab-btn service-tab-btn" data-filter="cert" data-i18n="tabCert">दाखले व प्रमाणपत्रे</button>
+        <button class="tab-btn service-tab-btn" data-filter="revenue" data-i18n="tabRevenue">कर व महसूल</button>
+        <button class="tab-btn service-tab-btn" data-filter="civic" data-i18n="tabCivic">नागरी व पाणी पुरवठा</button>
+        <button type="button" class="btn btn-sm btn-green" id="btnSectionAllApplications" style="margin-left:auto;">
+          📥 आलेले सर्व अर्ज (<span id="allAppsCountBadge">0</span>)
+        </button>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="services-grid">
+        <!-- 1. Birth Certificate -->
+        <div class="service-card" data-category="cert">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-wrap bg-blue-soft">👶</div>
+              <span class="service-time-badge">३ दिवस (3 Days)</span>
+            </div>
+            <h3>जन्म प्रमाणपत्र (Birth Certificate)</h3>
+            <p>गावात झालेल्या जन्माची नमुना ५ मधील अधिकृत डिजिटल नोंद व प्रमाणपत्र मिळवण्यासाठी अर्ज करा.</p>
+            <ul class="service-meta-list">
+              <li>📋 कागदपत्रे: रुग्णालयाची पावती / प्रतिज्ञापत्र, आधार कार्ड</li>
+              <li>💰 शुल्क: नियमानुसार नाममात्र (₹२०)</li>
+            </ul>
+          </div>
+          <div class="service-card-actions">
+            <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="जन्म प्रमाणपत्र (Birth Certificate)">
+              ऑनलाइन अर्ज करा
+            </button>
+          </div>
+        </div>
+
+        <!-- 2. Death Certificate -->
+        <div class="service-card" data-category="cert">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-wrap bg-orange-soft">🕊️</div>
+              <span class="service-time-badge">३ दिवस (3 Days)</span>
+            </div>
+            <h3>मृत्यू प्रमाणपत्र (Death Certificate)</h3>
+            <p>गावातील मृत्यू नोंदीनुसार नमुना ६ मधील अधिकृत मृत्यू दाखला त्वरित मिळवा.</p>
+            <ul class="service-meta-list">
+              <li>📋 कागदपत्रे: डॉक्टर प्रमाणपत्र / वैकुंठधाम नोंद, वारसाचा आधार</li>
+              <li>💰 शुल्क: नाममात्र (₹२०)</li>
+            </ul>
+          </div>
+          <div class="service-card-actions">
+            <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="मृत्यू प्रमाणपत्र (Death Certificate)">
+              ऑनलाइन अर्ज करा
+            </button>
+          </div>
+        </div>
+
+        <!-- 3. Marriage Certificate -->
+        <div class="service-card" data-category="cert">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-wrap bg-purple-soft">💍</div>
+              <span class="service-time-badge">५ दिवस (5 Days)</span>
+            </div>
+            <h3>विवाह नोंदणी प्रमाणपत्र (Marriage Reg.)</h3>
+            <p>महाराष्ट्र विवाह नोंदणी अधिनियमांतर्गत विवाहाची कायदेशीर नोंद व प्रमाणपत्र.</p>
+            <ul class="service-meta-list">
+              <li>📋 कागदपत्रे: वधू-वर आधार, लग्नपत्रिका, ३ साक्षीदारांचे आधार</li>
+              <li>💰 शुल्क: शासन नियमानुसार</li>
+            </ul>
+          </div>
+          <div class="service-card-actions">
+            <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="विवाह नोंदणी प्रमाणपत्र (Marriage Certificate)">
+              ऑनलाइन अर्ज करा
+            </button>
+          </div>
+        </div>
+
+        <!-- 4. Property Tax Extract (Namoona 8) -->
+        <div class="service-card" data-category="revenue">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-wrap bg-green-soft">🏠</div>
+              <span class="service-time-badge">२४ तास (24 Hours)</span>
+            </div>
+            <h3>नमुना ८ घरपट्टी उतारा (Property Assessment)</h3>
+            <p>ग्रामपंचायत हद्दीतील घराचा / मिळकतीचा अधिकृत कर आकारणी उतारा (८-अ).</p>
+            <ul class="service-meta-list">
+              <li>📋 कागदपत्रे: चालू वर्षाची घरपट्टी पावती, मिळकत क्रमांक</li>
+              <li>💰 शुल्क: ₹१० प्रति प्रत</li>
+            </ul>
+          </div>
+          <div class="service-card-actions">
+            <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="नमुना ८ घरपट्टी उतारा (Property Tax Extract)">
+              ऑनलाइन अर्ज करा
+            </button>
+          </div>
+        </div>
+
+        <!-- 5. Residence Certificate -->
+        <div class="service-card" data-category="cert">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-wrap bg-blue-soft">📍</div>
+              <span class="service-time-badge">२ दिवस (2 Days)</span>
+            </div>
+            <h3>रहिवासी दाखला (Residence Certificate)</h3>
+            <p>शासकीय कामांसाठी, बँक खात्यासाठी व शैक्षणिक कारणासाठी अधिकृत रहिवासी प्रमाणपत्र.</p>
+            <ul class="service-meta-list">
+              <li>📋 कागदपत्रे: आधार कार्ड, रेशन कार्ड, वीज बिल</li>
+              <li>💰 शुल्क: मोफत / नाममात्र</li>
+            </ul>
+          </div>
+          <div class="service-card-actions">
+            <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="रहिवासी दाखला (Residence Certificate)">
+              ऑनलाइन अर्ज करा
+            </button>
+          </div>
+        </div>
+
+        <!-- 6. No Objection Certificate (NOC) -->
+        <div class="service-card" data-category="revenue">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-wrap bg-orange-soft">📄</div>
+              <span class="service-time-badge">४ दिवस (4 Days)</span>
+            </div>
+            <h3>ना हरकत प्रमाणपत्र (NOC - बांधकाम / वीज)</h3>
+            <p>नवीन वीज मीटर जोडणी, घर बांधकाम किंवा व्यवसाय सुरू करण्यासाठी आवश्यक ना-हरकत.</p>
+            <ul class="service-meta-list">
+              <li>📋 कागदपत्रे: जागा मालकी हक्क पुरावा, नमुना ८ उतारा</li>
+              <li>💰 थकबाकी निरंक असणे आवश्यक</li>
+            </ul>
+          </div>
+          <div class="service-card-actions">
+            <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="ना हरकत प्रमाणपत्र (NOC)">
+              ऑनलाइन अर्ज करा
+            </button>
+          </div>
+        </div>
+
+        <!-- 7. Water Connection -->
+        <div class="service-card" data-category="civic">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-wrap bg-blue-soft">🚰</div>
+              <span class="service-time-badge">५ दिवस (5 Days)</span>
+            </div>
+            <h3>नवीन नळ जोडणी अर्ज (Water Tap Connection)</h3>
+            <p>जल जीवन मिशन अंतर्गत घरोघरी नळाद्वारे शुद्ध पिण्याच्या पाण्याच्या जोडणीसाठी अर्ज.</p>
+            <ul class="service-meta-list">
+              <li>📋 कागदपत्रे: आधार कार्ड, मिळकत पुरावा, प्लंबिंग नकाशा</li>
+              <li>💰 अनामत रक्कम शासन निर्णयानुसार</li>
+            </ul>
+          </div>
+          <div class="service-card-actions">
+            <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="नवीन नळ जोडणी अर्ज (Water Connection)">
+              ऑनलाइन अर्ज करा
+            </button>
+          </div>
+        </div>
+
+        <!-- 8. Niradhar Certificate -->
+        <div class="service-card" data-category="cert">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-wrap bg-purple-soft">🤝</div>
+              <span class="service-time-badge">३ दिवस (3 Days)</span>
+            </div>
+            <h3>निराधार / विधवा दाखला (Niradhar Certificate)</h3>
+            <p>संजय गांधी निराधार व श्रावणबाळ पेन्शन योजनेसाठी आवश्यक ग्रामपंचायत शिफारस दाखला.</p>
+            <ul class="service-meta-list">
+              <li>📋 कागदपत्रे: आधार, वयाचा दाखला, उत्पन्न दाखला</li>
+              <li>💰 शुल्क: मोफत</li>
+            </ul>
+          </div>
+          <div class="service-card-actions">
+            <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="निराधार दाखला (Niradhar Certificate)">
+              ऑनलाइन अर्ज करा
+            </button>
+          </div>
+        </div>
+
+        <!-- 9. Streetlight & Civic Service -->
+        <div class="service-card" data-category="civic">
+          <div>
+            <div class="service-card-top">
+              <div class="service-icon-wrap bg-green-soft">💡</div>
+              <span class="service-time-badge">२४ तास (24 Hours)</span>
+            </div>
+            <h3>दिवाबत्ती व स्वच्छता सेवा विनंती</h3>
+            <p>गल्लीतील बंद पथदिवे, कचरा उचलणे किंवा गटार सफाईबाबत थेट सेवा विनंती नोंदवा.</p>
+            <ul class="service-meta-list">
+              <li>📋 प्रभाग क्रमांक व ठिकाणाचा तपशील द्या</li>
+              <li>💰 मोफत नागरी सेवा</li>
+            </ul>
+          </div>
+          <div class="service-card-actions">
+            <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="दिवाबत्ती व स्वच्छता सेवा विनंती">
+              ऑनलाइन नोंदवा
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Application Status Tracking Strip -->
+      <div class="service-tracking-banner">
+        <div class="tracking-text">
+          <h3 data-i18n="trackBannerTitle">तुमच्या अर्जाची सद्यस्थिती तपासा</h3>
+          <p data-i18n="trackBannerSub">तुमचा अर्ज संदर्भ क्रमांक टाकून दाखल्याची प्रगती पहा (उदा. TAP-SRV-1021 किंवा TAP-SRV-2045)</p>
+        </div>
+        <div class="tracking-input-group">
+          <input type="text" id="trackAppInput" placeholder="संदर्भ क्रमांक टाका (उदा. TAP-SRV-1021)...">
+          <button class="btn btn-primary btn-sm" id="btnTrackApplication" data-i18n="trackBtn">तपासा</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       GOVERNMENT SCHEMES / YOJNA SECTION (शासकीय योजना)
+       ========================================================================== -->
+  <section class="section" id="yojna">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="secYojnaTag">कल्याणकारी योजना</span>
+        <h2 class="section-title" data-i18n="secYojnaTitle">केंद्र व राज्य शासकीय योजना (Yojna)</h2>
+        <p class="section-subtitle" data-i18n="secYojnaSub">
+          ग्रामीण भागातील शेतकरी, महिला, युवक आणि ज्येष्ठ नागरिकांसाठी उपलब्ध महत्त्वाच्या कल्याणकारी योजना
+        </p>
+      </div>
+
+      <!-- Yojana Official Portals Launcher (Direct Official Links) -->
+      <div class="yojna-portal-launcher">
+        <div class="yojna-portal-launcher-head">
+          <div>
+            <h3 data-i18n="portalLauncherTitle">🔗 शासकीय योजना व अधिकृत पोर्टल्स थेट दुवे (Official Portal Links)</h3>
+            <p data-i18n="portalLauncherSub">शेतकरी, महिला, कामगार व नागरिकांसाठी केंद्र व राज्य शासनाची थेट अधिकृत संकेतस्थळे</p>
+          </div>
+          <span class="portal-launcher-badge">✓ १६+ अधिकृत पोर्टल लिंक्स</span>
+        </div>
+
+        <div class="portal-buttons-grid">
+          <!-- 1. Mahila Shetakari -->
+          <a href="https://mksp.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="महिला शेतकरी सक्षमीकरण योजना (MKSP)">
+            <span class="portal-icon">🌾</span>
+            <div class="portal-text">
+              <div class="portal-title">महिला शेतकरी (MKSP)</div>
+              <div class="portal-sub">mksp.gov.in • महिला शेती निधी</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 2. MahaDBT Farmer Login -->
+          <a href="https://mahadbt.maharashtra.gov.in/farmer/login/login" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="महाडीबीटी शेतकरी योजना लॉगिन">
+            <span class="portal-icon">🚜</span>
+            <div class="portal-text">
+              <div class="portal-title">महाडीबीटी शेतकरी लॉगिन</div>
+              <div class="portal-sub">mahadbt.maharashtra.gov.in • शेती अवजारे</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 3. AgriStack -->
+          <a href="https://agristack.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="अॅग्रीस्टॅक - डिजिटल कृषी परिसंस्था">
+            <span class="portal-icon">📲</span>
+            <div class="portal-text">
+              <div class="portal-title">अॅग्रीस्टॅक (AgriStack)</div>
+              <div class="portal-sub">agristack.gov.in • शेतकरी डिजिटल ओळख</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 4. CSC Digital Seva -->
+          <a href="https://digitalseva.csc.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="सीएससी डिजिटल सेवा पोर्टल">
+            <span class="portal-icon">💻</span>
+            <div class="portal-text">
+              <div class="portal-title">सीएससी (CSC Digital Seva)</div>
+              <div class="portal-sub">digitalseva.csc.gov.in • ई-सेवा केंद्र</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 5. MahaBOCW -->
+          <a href="https://mahabocw.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="महाराष्ट्र इमारत व इतर बांधकाम कामगार कल्याणकारी मंडळ">
+            <span class="portal-icon">👷</span>
+            <div class="portal-text">
+              <div class="portal-title">महाबीओसीडब्ल्यू (MahaBOCW)</div>
+              <div class="portal-sub">mahabocw.in • बांधकाम कामगार कल्याण</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 6. Ayushman Bharat -->
+          <a href="https://beneficiary.nha.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="आयुष्मान भारत - PM-JAY व आभा कार्ड">
+            <span class="portal-icon">🏥</span>
+            <div class="portal-text">
+              <div class="portal-title">आयुष्मान भारत (PM-JAY)</div>
+              <div class="portal-sub">beneficiary.nha.gov.in • ₹५ लाख उपचार</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 7. MahaBMS -->
+          <a href="https://mahabms.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="महाबीएमएस - महाराष्ट्र बजेट व बांधकाम व्यवस्थापन">
+            <span class="portal-icon">🏗️</span>
+            <div class="portal-text">
+              <div class="portal-title">महाबीएमएस (MahaBMS)</div>
+              <div class="portal-sub">mahabms.maharashtra.gov.in • इमारत निधी</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 8. Mahabhulekh -->
+          <a href="https://bhulekh.mahabhumi.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="महाभूलेख - डिजिटल ७/१२ व ८-अ उतारा">
+            <span class="portal-icon">📜</span>
+            <div class="portal-text">
+              <div class="portal-title">महाभूलेख (MahaBhulekh)</div>
+              <div class="portal-sub">bhulekh.mahabhumi.gov.in • ७/१२ व ८-अ</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 9. RCMS -->
+          <a href="https://rcms.mahafood.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="आरसीएमएस - महाराष्ट्र रेशन कार्ड पोर्टल">
+            <span class="portal-icon">🍚</span>
+            <div class="portal-text">
+              <div class="portal-title">आरसीएमएस (RCMS रेशन)</div>
+              <div class="portal-sub">rcms.mahafood.gov.in • अन्न पुरवठा</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 10. MahaOnline -->
+          <a href="https://aaplesarkar.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="महाऑनलाइन आपले सरकार पोर्टल">
+            <span class="portal-icon">🏛️</span>
+            <div class="portal-text">
+              <div class="portal-title">महाऑनलाइन (आपले सरकार)</div>
+              <div class="portal-sub">aaplesarkar.mahaonline.gov.in • दाखले</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 11. PAN Services -->
+          <a href="https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="पॅन कार्ड सेवा (NSDL / UTIITSL)">
+            <span class="portal-icon">💳</span>
+            <div class="portal-text">
+              <div class="portal-title">पॅन कार्ड सेवा (PAN)</div>
+              <div class="portal-sub">nsdl.com / utiitsl • नवीन व दुरुस्ती</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 12. Sarkari Vigyapan -->
+          <a href="https://sarkarivigyapan.com/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="सरकारी विज्ञापन - ताज्या योजना व भरती">
+            <span class="portal-icon">📢</span>
+            <div class="portal-text">
+              <div class="portal-title">सरकारी विज्ञापन</div>
+              <div class="portal-sub">sarkarivigyapan.com • योजना व भरती</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 13. Maharashtra Gov -->
+          <a href="https://maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="महाराष्ट्र शासन अधिकृत मुख्य संकेतस्थळ">
+            <span class="portal-icon">🏛️</span>
+            <div class="portal-text">
+              <div class="portal-title">महाराष्ट्र शासन (Maha Gov)</div>
+              <div class="portal-sub">maharashtra.gov.in • शासन निर्णय व सेवा</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 14. India Gov -->
+          <a href="https://www.india.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="राष्ट्रीय पोर्टल - भारत सरकार">
+            <span class="portal-icon">🇮🇳</span>
+            <div class="portal-text">
+              <div class="portal-title">भारत सरकार (India.gov.in)</div>
+              <div class="portal-sub">india.gov.in • राष्ट्रीय पोर्टल व योजना</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 15. eGramSwaraj -->
+          <a href="https://egramswaraj.gov.in/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="ई-ग्रामस्वराज - पंचायत राज मंत्रालय, भारत सरकार">
+            <span class="portal-icon">🏡</span>
+            <div class="portal-text">
+              <div class="portal-title">ई-ग्रामस्वराज (eGramSwaraj)</div>
+              <div class="portal-sub">egramswaraj.gov.in • ग्राम विकास कामे व निधी</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+
+          <!-- 16. e-Courts e-Filing -->
+          <a href="https://filing.ecourts.gov.in/pdedev/" target="_blank" rel="noopener noreferrer" class="portal-direct-btn" title="ई-कोर्ट्स ई-फायलिंग व न्यायालयीन सेवा पोर्टल">
+            <span class="portal-icon">⚖️</span>
+            <div class="portal-text">
+              <div class="portal-title">ई-कोर्ट्स फायलिंग (e-Courts)</div>
+              <div class="portal-sub">filing.ecourts.gov.in • ऑनलाइन न्यायालय सेवा</div>
+            </div>
+            <span class="portal-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Scheme Filter Nav -->
+      <div class="scheme-filter-nav">
+        <button class="scheme-filter-btn active" data-category="all" data-i18n="yojnaFilterAll">सर्व योजना</button>
+        <button class="scheme-filter-btn" data-category="portals" data-i18n="yojnaFilterPortals">🌐 ऑनलाइन पोर्टल्स व ई-सेवा</button>
+        <button class="scheme-filter-btn" data-category="agri" data-i18n="yojnaFilterAgri">कृषी व शेतकरी</button>
+        <button class="scheme-filter-btn" data-category="women" data-i18n="yojnaFilterWomen">महिला व बालकल्याण</button>
+        <button class="scheme-filter-btn" data-category="housing" data-i18n="yojnaFilterHousing">घरकुल</button>
+        <button class="scheme-filter-btn" data-category="sanitation" data-i18n="yojnaFilterSanitation">पाणी व स्वच्छता</button>
+        <button class="scheme-filter-btn" data-category="social" data-i18n="yojnaFilterSocial">सामाजिक न्याय व कामगार</button>
+        <button class="btn btn-sm btn-green admin-inline-btn" id="btnSectionAddYojna" style="margin-left:0.5rem;">
+          ➕ नवीन योजना जोडा (Add Yojna)
+        </button>
+      </div>
+
+      <!-- Schemes Grid -->
+      <div class="schemes-grid" id="schemesGridContainer">
+        <!-- 1. PMAY-G (Housing) -->
+        <div class="scheme-card" data-category="housing">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">गृहनिर्माण (Housing)</span>
+            <span class="scheme-benefit-tag">₹१,२०,००० + मजुरी अनुदान</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>प्रधानमंत्री आवास योजना (ग्रामीण)</h3>
+              <p>बेघर आणि कच्च्या घरात राहणाऱ्या ग्रामीण कुटुंबांना पक्के घर बांधण्यासाठी थेट बँक खात्यात आर्थिक सहाय्य.</p>
+              <div class="scheme-highlights">
+                <strong>पात्रता निकष:</strong>
+                SECC-2011 यादीत नाव असणे किंवा आवास प्लस २०२४ सर्वेक्षणातील पात्र कुटुंब, स्वतःची जागा किंवा जागा उपलब्ध.
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="प्रधानमंत्री आवास योजना (PMAY-G)">
+                अर्ज माहिती व नोंदणी
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Ladki Bahin Yojana (Women) -->
+        <div class="scheme-card" data-category="women">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">महिला कल्याण (Women)</span>
+            <span class="scheme-benefit-tag">₹१,५०० दरमहा थेट खात्यात</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>मुख्यमंत्री माझी लाडकी बहीण योजना</h3>
+              <p>महाराष्ट्रातील २१ ते ६५ वयोगटातील पात्र महिलांच्या आर्थिक स्वातंत्र्यासाठी आणि पोषणासाठी थेट मासिक आर्थिक मदत.</p>
+              <div class="scheme-highlights">
+                <strong>पात्रता निकष:</strong>
+                कुटुंबाचे वार्षिक उत्पन्न ₹२.५० लाखांपेक्षा कमी, आधार संलग्न बँक खाते, अधिवास दाखला.
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="मुख्यमंत्री माझी लाडकी बहीण योजना">
+                नोंदणी अर्ज करा
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Jal Jeevan Mission (Sanitation/Water) -->
+        <div class="scheme-card" data-category="sanitation">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">पिण्याचे पाणी (Water)</span>
+            <span class="scheme-benefit-tag">१००% मोफत नळ जोडणी</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>जल जीवन मिशन (हर घर जल योजना)</h3>
+              <p>तपोवन गावातील प्रत्येक घराला दररोज प्रति व्यक्ती ५५ लिटर शुद्ध व सुरक्षित पिण्याच्या पाण्याचा अखंड पुरवठा.</p>
+              <div class="scheme-highlights">
+                <strong>वैशिष्ट्ये:</strong>
+                गावात नवीन पाण्याच्या टाक्या, सौरऊर्जा पंप आणि वॉटर एटीएमद्वारे शुद्ध पाणी उपलब्ध.
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="जल जीवन मिशन नळ जोडणी">
+                नवीन जोडणी अर्ज
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. PM Kisan & Namo Shetkari (Agri) -->
+        <div class="scheme-card" data-category="agri">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">शेतकरी कल्याण (Agri)</span>
+            <span class="scheme-benefit-tag">₹१२,००० दरवर्षी सन्मान निधी</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>पीएम किसान + नमो शेतकरी सन्मान निधी</h3>
+              <p>शेतकऱ्यांना शेती खर्चासाठी केंद्र सरकारचे ₹६,००० आणि महाराष्ट्र शासनाचे ₹६,००० असे एकूण ₹१२,००० वार्षिक सहाय्य.</p>
+              <div class="scheme-highlights">
+                <strong>पात्रता निकष:</strong>
+                स्वतःच्या नावावर शेतजमीन, ई-केवायसी (e-KYC) पूर्ण, आधार जोडलेले बँक खाते.
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="पीएम किसान व नमो शेतकरी योजना">
+                नोंदणी / e-KYC मदत
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. MGNREGA (Employment) -->
+        <div class="scheme-card" data-category="agri">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">रोजगार हमी (MGNREGA)</span>
+            <span class="scheme-benefit-tag">१०० दिवस हमी रोजगार</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>महात्मा गांधी राष्ट्रीय ग्रामीण रोजगार हमी</h3>
+              <p>ग्रामीण कुटुंबातील अकुशल काम करू इच्छिणाऱ्या प्रौढ व्यक्तींना वर्षातून १०० दिवसांचे हक्काचे रोजगार व वेळेवर मजुरी.</p>
+              <div class="scheme-highlights">
+                <strong>कामे:</strong>
+                शेततळे, फळबाग लागवड, गोठा बांधकाम, विहीर पुनर्भरण, पांदण रस्ते विकास.
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="मनरेगा जॉब कार्ड व काम मागणी अर्ज">
+                जॉब कार्डसाठी अर्ज
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. Swachh Bharat Mission (Sanitation) -->
+        <div class="scheme-card" data-category="sanitation">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">स्वच्छता (Swachh Bharat)</span>
+            <span class="scheme-benefit-tag">₹१२,००० शौचालय प्रोत्साहन अनुदान</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>स्वच्छ भारत मिशन (ग्रामीण शौचालय योजना)</h3>
+              <p>गावातील शौचालय नसलेल्या कुटुंबांना वैयक्तिक घरगुती पक्के शौचालय बांधण्यासाठी आर्थिक अनुदान.</p>
+              <div class="scheme-highlights">
+                <strong>उद्दिष्ट:</strong>
+                तपोवन गावाला १००% हागणदारीमुक्त (ODF Plus) आदर्श गाव ठेवणे.
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="शौचालय बांधकाम अनुदान अर्ज">
+                शौचालय अनुदान अर्ज
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7. Sanjay Gandhi Niradhar (Social) -->
+        <div class="scheme-card" data-category="social">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">सामाजिक सुरक्षा (Social)</span>
+            <span class="scheme-benefit-tag">₹१,५०० मासिक पेन्शन</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>संजय गांधी निराधार व श्रावणबाळ योजना</h3>
+              <p>निराधार वृद्ध, दिव्यांग व्यक्ती, विधवा महिला आणि अनाथ मुलांसाठी मासिक निर्वाह भत्ता पेन्शन योजना.</p>
+              <div class="scheme-highlights">
+                <strong>पात्रता निकष:</strong>
+                ६५ वर्षांवरील ज्येष्ठ नागरिक, किमान ४०% दिव्यांगत्व किंवा निराधार महिला, उत्पन्न मर्यादा ₹२१,०००/वर्ष.
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="संजय गांधी निराधार पेन्शन योजना">
+                पेन्शन अर्ज करा
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8. Kusum Solar Agricultural Pump (Agri) -->
+        <div class="scheme-card" data-category="agri">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">सौर कृषी ऊर्जा (Solar Pump)</span>
+            <span class="scheme-benefit-tag">९०% ते ९५% शासकीय अनुदान</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>पीएम कुसुम सौर कृषी पंप योजना</h3>
+              <p>शेतकऱ्यांना सिंचनासाठी दिवसा वीज मिळावी म्हणून ३ HP, ५ HP व ७.५ HP सौर कृषी पंपांवर भरघोस अनुदान.</p>
+              <div class="scheme-highlights">
+                <strong>फायदे:</strong>
+                लोडशेडिंगची चिंता मिटली, शून्य वीज बिल आणि पाण्याची शाश्वत उपलब्धता.
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <button class="btn btn-primary btn-sm btn-apply-service" data-service-name="कुसुम सौर कृषी पंप योजना">
+                सौर पंपासाठी नोंदणी
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. Mahila Shetakari (MKSP) -->
+        <div class="scheme-card" data-category="women agri portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">महिला व कृषी (Women & Agri)</span>
+            <span class="scheme-benefit-tag">प्रशिक्षण, अवजारे व बीज अनुदान</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>महिला शेतकरी सक्षमीकरण योजना (MKSP)</h3>
+              <p>ग्रामीण भागातील महिला शेतकऱ्यांचा शेतीमध्ये सहभाग वाढवून त्यांना आधुनिक सेंद्रिय शेती, औजारे बँक व स्वावलंबी शेतीसाठी आर्थिक व तांत्रिक सहाय्य.</p>
+              <div class="scheme-highlights">
+                <strong>उद्दिष्ट:</strong>
+                महिला शेतकरी उत्पादक गट (FPO), सेंद्रिय निविष्ठा उत्पादन व मूल्यवर्धन प्रशिक्षण.
+                <br><strong>अधिकृत पोर्टल:</strong> mksp.gov.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://mksp.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                अधिकृत पोर्टलवर जा ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="महिला शेतकरी योजना (MKSP)">
+                मार्गदर्शन अर्ज
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 10. MahaDBT Farmer Login -->
+        <div class="scheme-card" data-category="agri portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">थेट शेतकरी लाभ (MahaDBT)</span>
+            <span class="scheme-benefit-tag">ट्रॅक्टर, सिंचन व औजारे १००% थेट लाभ</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>महाडीबीटी शेतकरी लॉगिन (MahaDBT Farmer Portal)</h3>
+              <p>महाराष्ट्र शासनाच्या कृषी विभागाचे अधिकृत पोर्टल. शेती औजारे, ट्रॅक्टर, ठिबक व तुषार सिंचन, पीव्हीसी पाईप्स, शेततळे व फळबाग अनुदानासाठी थेट शेतकरी लॉगिन.</p>
+              <div class="scheme-highlights">
+                <strong>सेवा:</strong>
+                एकाच अर्जावर अनेक कृषी योजनांचा लाभ, आधार संलग्न थेट बँक खात्यात अनुदान वितरण.
+                <br><strong>अधिकृत पोर्टल:</strong> mahadbt.maharashtra.gov.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://mahadbt.maharashtra.gov.in/farmer/login/login" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                MahaDBT शेतकरी लॉगिन ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="MahaDBT शेतकरी नोंदणी सहाय्य">
+                नोंदणी मदत
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. AgriStack -->
+        <div class="scheme-card" data-category="agri portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">डिजिटल कृषी (AgriStack)</span>
+            <span class="scheme-benefit-tag">डिजिटल फार्मर आयडी (Farmer ID)</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>अॅग्रीस्टॅक - डिजिटल शेतकरी ओळख (AgriStack)</h3>
+              <p>केंद्र व राज्य शासनाचा महत्त्वाकांक्षी डिजिटल कृषी प्रकल्प. शेतकऱ्यांचे डिजिटल ओळखपत्र (Farmer Registry), ई-पीक पाहणी, थेट पीक कर्ज व पीक विम्याची डिजिटल पडताळणी.</p>
+              <div class="scheme-highlights">
+                <strong>वैशिष्ट्ये:</strong>
+                आधार व ७/१२ संलग्न डिजिटल शेतकरी नोंद, मध्यस्थांशिवाय सर्व शासकीय योजनांचा पारदर्शक लाभ.
+                <br><strong>अधिकृत पोर्टल:</strong> agristack.gov.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://agristack.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                AgriStack पोर्टल ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="AgriStack शेतकरी नोंदणी">
+                नोंदणी मदत
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12. CSC Digital Seva -->
+        <div class="scheme-card" data-category="portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">ई-प्रशासन (Digital Seva)</span>
+            <span class="scheme-benefit-tag">४००+ शासकीय व बँकिंग सेवा</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>सीएससी डिजिटल सेवा केंद्र (CSC Digital Seva)</h3>
+              <p>कॉमन सर्व्हिस सेंटर (CSC) हे ग्रामीण भागातील नागरिकांना शासकीय दाखले, पॅन कार्ड, आधार सेवा, पेन्शन, विमा, बँकिंग व विविध स्पर्धा परीक्षा अर्ज भरण्यासाठीचे अधिकृत केंद्र आहे.</p>
+              <div class="scheme-highlights">
+                <strong>नागरी लाभ:</strong>
+                ग्रामस्थांना तालुक्याला न जाता गावातील सीएससी केंद्रातून सर्व योजना व सेवा एकाच छताखाली उपलब्ध.
+                <br><strong>अधिकृत पोर्टल:</strong> digitalseva.csc.gov.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://digitalseva.csc.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                CSC सेवा पोर्टल ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="CSC ग्रामपंचायत सेवा">
+                सेवा केंद्र माहिती
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 13. MahaBOCW -->
+        <div class="scheme-card" data-category="social portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">कामगार कल्याण (Labour Welfare)</span>
+            <span class="scheme-benefit-tag">भांडी संच, सुरक्षा किट व पेन्शन</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>महाबीओसीडब्ल्यू कामगार कल्याण मंडळ (MahaBOCW)</h3>
+              <p>महाराष्ट्र इमारत व इतर बांधकाम कामगार कल्याणकारी मंडळ (MahaBOCW) अंतर्गत नोंदणीकृत कामगारांना मोफत संसारोपयोगी भांडी संच, सुरक्षा संच, आरोग्य विमा व मासिक पेन्शन सहाय्य.</p>
+              <div class="scheme-highlights">
+                <strong>पात्रता:</strong>
+                १८ ते ६० वयोगटातील ९० दिवस बांधकाम काम केलेले कामगार, स्मार्ट ओळखपत्र वाटप.
+                <br><strong>अधिकृत पोर्टल:</strong> mahabocw.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://mahabocw.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                MahaBOCW पोर्टल ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="MahaBOCW कामगार नोंदणी">
+                कामगार नोंदणी अर्ज
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 14. Ayushman Bharat -->
+        <div class="scheme-card" data-category="social portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">आरोग्य सुरक्षा (Health Shield)</span>
+            <span class="scheme-benefit-tag">₹५,००,००० मोफत कॅशलेस उपचार</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>आयुष्मान भारत - आभा व पीएम-जेएवाय (Ayushman Bharat)</h3>
+              <p>पंतप्रधान जन आरोग्य योजनेअंतर्गत देशातील व राज्यातील प्रमुख सरकारी व खाजगी रुग्णालयांमध्ये दरवर्षी ५ लाख रुपयांपर्यंत मोफत कॅशलेस उपचार व डिजिटल आभा कार्ड.</p>
+              <div class="scheme-highlights">
+                <strong>कवरेज:</strong>
+                गंभीर आजार, शस्त्रक्रिया, औषधे व तपासण्या मोफत. संपूर्ण कुटुंबासाठी एकाच कार्डावर संरक्षण.
+                <br><strong>अधिकृत पोर्टल:</strong> beneficiary.nha.gov.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://beneficiary.nha.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                आयुष्मान पोर्टल लॉगिन ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="आयुष्मान भारत कार्ड नोंदणी">
+                आभा कार्ड नोंदणी
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 15. MahaBMS -->
+        <div class="scheme-card" data-category="portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">बांधकाम व निधी (Works & Budget)</span>
+            <span class="scheme-benefit-tag">विकास निधी व अंदाजपत्रक व्यवस्थापन</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>महाबीएमएस प्रणाली (MahaBMS - Works & Budget)</h3>
+              <p>महाराष्ट्र इमारत व विकासकामे बजेट व्यवस्थापन प्रणाली. ग्रामपंचायत, पंचायत समिती व जिल्हा परिषद अंतर्गत इमारती, रस्ते व पायाभूत विकासकामांच्या निधी वितरणाचे अधिकृत पोर्टल.</p>
+              <div class="scheme-highlights">
+                <strong>पारदर्शकता:</strong>
+                शासकीय इमारती, शाळा, दवाखाने व विकासकामांच्या अंदाजपत्रकांची (Estimates) तपासणी व निधी ट्रॅकिंग.
+                <br><strong>अधिकृत पोर्टल:</strong> mahabms.maharashtra.gov.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://mahabms.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                MahaBMS पोर्टलवर जा ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="MahaBMS विकास निधी माहिती">
+                निधी तपशील
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 16. Mahabhulekh -->
+        <div class="scheme-card" data-category="agri portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">जमीन महसूल (Land Records)</span>
+            <span class="scheme-benefit-tag">डिजिटल ७/१२, ८-अ व फेरफार ऑनलाईन</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>महाभूलेख (MahaBhulekh - ७/१२ व ८-अ भूमी अभिलेख)</h3>
+              <p>महाराष्ट्र शासनाच्या महसूल विभागाचे अधिकृत महाभूलेख पोर्टल. सर्व शेतजमिनींचे डिजिटल स्वाक्षरी असलेले ७/१२ व ८-अ उतारे आणि फेरफार स्थिती मोफत उपलब्ध.</p>
+              <div class="scheme-highlights">
+                <strong>नागरी सोय:</strong>
+                तलाठी कार्यालयात न जाता घरबसल्या मोबाइलवरून तात्काळ अधिकृत ७/१२ व ८-अ उतारा पहा व डाऊनलोड करा.
+                <br><strong>अधिकृत पोर्टल:</strong> bhulekh.mahabhumi.gov.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://bhulekh.mahabhumi.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                महाभूलेख ७/१२ पहा ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="महाभूलेख ७/१२ उतारा सहाय्य">
+                उतारा मदत
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 17. RCMS -->
+        <div class="scheme-card" data-category="social portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">अन्न व नागरी पुरवठा (Ration Portal)</span>
+            <span class="scheme-benefit-tag">डिजिटल रेशन कार्ड व धान्य कोटा</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>आरसीएमएस रेशन कार्ड पोर्टल (RCMS Maharashtra)</h3>
+              <p>अन्न, नागरी पुरवठा व ग्राहक संरक्षण विभागाचे अधिकृत रेशन कार्ड पोर्टल (RCMS). नवीन रेशन कार्ड अर्ज, विभक्त रेशन कार्ड, नाव जोडणे / कमी करणे व मासिक धान्य वाटप तपासणी.</p>
+              <div class="scheme-highlights">
+                <strong>सेवा:</strong>
+                राष्ट्रीय अन्न सुरक्षा कायदा (NFSA) अंतर्गत मोफत रेशन धान्य कोटा, शिधापत्रिका ऑनलाइन पडताळणी.
+                <br><strong>अधिकृत पोर्टल:</strong> rcms.mahafood.gov.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://rcms.mahafood.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                RCMS रेशन पोर्टल ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="RCMS रेशन कार्ड अर्ज सहाय्य">
+                रेशन कार्ड अर्ज
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 18. MahaOnline -->
+        <div class="scheme-card" data-category="portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">शासकीय सेवा (Aaple Sarkar)</span>
+            <span class="scheme-benefit-tag">सर्व शासकीय दाखले व प्रमाणपत्रे</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>महाऑनलाइन आपले सरकार पोर्टल (MahaOnline)</h3>
+              <p>महाराष्ट्र शासनाचे नागरिक सेवा पोर्टल. जातीचा दाखला, उत्पन्नाचा दाखला, डोमिसाईल (अधिवास), नॉन-क्रिमीलेअर, वय व राष्ट्रीयत्व दाखल्यांसाठी थेट ऑनलाइन अर्ज.</p>
+              <div class="scheme-highlights">
+                <strong>सेवा हमी कायदा (RTS):</strong>
+                ठरवून दिलेल्या वेळेत डिजिटल स्वाक्षरीसह अधिकृत प्रमाणपत्र घरपोच उपलब्ध.
+                <br><strong>अधिकृत पोर्टल:</strong> aaplesarkar.mahaonline.gov.in
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://aaplesarkar.mahaonline.gov.in/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                आपले सरकार लॉगिन ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="महाऑनलाइन दाखले सहाय्य">
+                दाखला मार्गदर्शन
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 19. PAN Services -->
+        <div class="scheme-card" data-category="portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">आयकर व ओळख पुरावा (PAN ID)</span>
+            <span class="scheme-benefit-tag">नवीन पॅन कार्ड व इन्स्टंट ई-पॅन</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>पॅन कार्ड सेवा (PAN Services - NSDL / Protean)</h3>
+              <p>आयकर विभागाचे अधिकृत पॅन कार्ड अर्ज पोर्टल. नवीन पॅन कार्ड (Form 49A), पॅन कार्ड दुरुस्ती, हरवलेले पॅन कार्ड रीप्रिंट आणि आधार-पॅन लिंकिंग सेवा.</p>
+              <div class="scheme-highlights">
+                <strong>सेवा:</strong>
+                आधार ई-केवायसीद्वारे काही मिनिटांत इन्स्टंट डिजिटल ई-पॅन आणि १० दिवसांत मूळ प्लास्टिक कार्ड घरी उपलब्ध.
+                <br><strong>अधिकृत पोर्टल:</strong> onlineservices.nsdl.com / pan.utiitsl.com
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                NSDL पॅन कार्ड अर्ज ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="पॅन कार्ड अर्ज सहाय्य">
+                पॅन कार्ड मदत
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 20. Sarkari Vigyapan -->
+        <div class="scheme-card" data-category="portals">
+          <div class="scheme-card-header">
+            <span class="scheme-category-badge">योजना व भरती अपडेट्स (Daily Alerts)</span>
+            <span class="scheme-benefit-tag">सर्व ताज्या शासकीय योजना व जाहिराती</span>
+          </div>
+          <div class="scheme-card-body">
+            <div>
+              <h3>सरकारी विज्ञापन (Sarkari Vigyapan Portal)</h3>
+              <p>केंद्र व राज्य शासनाच्या सर्व ताज्या योजना, नोकरी भरती जाहिराती, निकाल, प्रवेशपत्रे, शिष्यवृत्ती आणि शासकीय योजनांच्या अर्जांची संपूर्ण खात्रीशीर माहिती एकाच ठिकाणी.</p>
+              <div class="scheme-highlights">
+                <strong>नागरी लाभ:</strong>
+                शेतकऱ्यांना, विद्यार्थ्यांना व तरुणांना सरकारी योजनांचे थेट अर्ज दुवे (Direct Links) व मोफत अलर्ट्स.
+                <br><strong>अधिकृत संकेतस्थळ:</strong> sarkarivigyapan.com
+              </div>
+            </div>
+            <div class="scheme-actions">
+              <a href="https://sarkarivigyapan.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                SarkariVigyapan.com वर जा ↗
+              </a>
+              <button class="btn btn-outline-primary btn-sm btn-apply-service" data-service-name="सरकारी विज्ञापन योजना अपडेट्स">
+                योजना माहिती
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scheme Eligibility Assistant Card -->
+      <div class="scheme-assistant-card">
+        <div class="assistant-head">
+          <h3>🎯 योजना पात्रता सहाय्यक (Scheme Eligibility Checker)</h3>
+          <p>तुमचा प्रवर्ग आणि तपशील निवडा; प्रणाली तुमच्यासाठी लागू असलेल्या सर्व शासकीय योजना त्वरित शोधून देईल.</p>
+        </div>
+        <div class="assistant-form-grid">
+          <div class="assistant-group">
+            <label>सामाजिक प्रवर्ग (Social Category):</label>
+            <select id="assistCategory">
+              <option value="general">सर्वसाधारण (General)</option>
+              <option value="obc">इतर मागासवर्गीय (OBC)</option>
+              <option value="sc_st">अनु. जाती / जमाती (SC / ST)</option>
+              <option value="women">महिला कुटुंबप्रमुख (Women Head)</option>
+            </select>
+          </div>
+          <div class="assistant-group">
+            <label>व्यवसाय / शेती (Occupation):</label>
+            <select id="assistOccupation">
+              <option value="farmer">अल्पभूधारक शेतकरी (Small Farmer)</option>
+              <option value="landless">शेतमजूर / भूमिहीन (Laborer)</option>
+              <option value="women">गृहिणी / बचत गट सदस्य (Women)</option>
+              <option value="artisan">ग्रामीण कारागीर / व्यावसायिक</option>
+            </select>
+          </div>
+          <div class="assistant-group">
+            <label>वार्षिक उत्पन्न मर्यादा (Annual Income):</label>
+            <select id="assistIncome">
+              <option value="low">₹१ लाख पेक्षा कमी (Below 1 Lakh)</option>
+              <option value="mid">₹१ लाख ते ₹२.५० लाख</option>
+              <option value="high">₹२.५० लाखांपेक्षा जास्त</option>
+            </select>
+          </div>
+          <div>
+            <button class="btn btn-primary" id="btnCheckEligibility">पात्र योजना शोधा</button>
+          </div>
+        </div>
+        <div id="schemeAssistantResult" class="assistant-result-box"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       DEVELOPMENT WORKS SECTION (विकासकामे व प्रकल्प)
+       ========================================================================== -->
+  <section class="section section-bg-alt" id="works">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="secWorksTag">गावातील प्रगती</span>
+        <h2 class="section-title" data-i18n="secWorksTitle">विकासकामे व पायाभूत प्रकल्प (Works)</h2>
+        <p class="section-subtitle" data-i18n="secWorksSub">
+          १५ वा वित्त आयोग, जिल्हा नियोजन निधी व इतर शासकीय अनुदानातून पूर्ण झालेली व सुरू असलेली कामे
+        </p>
+      </div>
+
+      <!-- Works Stats Overview -->
+      <div class="works-stat-grid" id="worksStatGridContainer">
+        <div class="work-summary-box">
+          <h4>एकूण खर्च केलेला निधी</h4>
+          <div class="summary-val">₹१.४५ कोटी</div>
+        </div>
+        <div class="work-summary-box">
+          <h4>पूर्ण झालेली विकासकामे</h4>
+          <div class="summary-val" style="color: var(--green-dark);">१८ कामे</div>
+        </div>
+        <div class="work-summary-box">
+          <h4>सध्या सुरू असलेली कामे</h4>
+          <div class="summary-val" style="color: var(--saffron-dark);">४ कामे</div>
+        </div>
+        <div class="work-summary-box">
+          <h4>सौर ऊर्जा व्याप्ती</h4>
+          <div class="summary-val" style="color: var(--blue);">१००% वॉर्ड</div>
+        </div>
+      </div>
+
+      <div style="display:flex; justify-content:flex-end; margin-bottom:1rem; gap:0.5rem; flex-wrap:wrap;">
+        <button class="btn btn-sm btn-green admin-inline-btn" id="btnSectionAddWork">
+          ➕ नवीन विकासकाम जोडा / संपादन (Add / Edit Works)
+        </button>
+      </div>
+
+      <!-- Works Projects Grid -->
+      <div class="works-grid" id="worksGridContainer">
+        <!-- Project 1: Concrete Roads -->
+        <div class="work-project-card">
+          <div class="work-image-wrap">
+            <img src="assets/images/project-road.svg" alt="सिमेंट रस्ते">
+            <span class="work-status-badge badge-completed">पूर्ण (Completed)</span>
+          </div>
+          <div class="work-body">
+            <h3>मुख्य रस्ता ते शाळा सिमेंट काँक्रीट रस्ता</h3>
+            <p>बस स्थानक ते जिल्हा परिषद शाळा दरम्यान अंतर्गत सिमेंट रस्ता व दोन्ही बाजूंना पेव्हर ब्लॉक फुटपाथ.</p>
+            <div class="work-progress-meta">
+              <span>प्रगती (Progress)</span>
+              <span>१००% पूर्ण</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 100%;"></div>
+            </div>
+            <div class="work-details-list">
+              <span><strong>मंजूर निधी:</strong> ₹२२.५० लाख</span>
+              <span><strong>निधी स्त्रोत:</strong> १५ वा वित्त आयोग</span>
+              <span><strong>वर्ष:</strong> २०२४-२५</span>
+              <span><strong>ठेकेदार:</strong> श्री समर्थ इन्फ्रा</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Jal Jeevan RO Plant -->
+        <div class="work-project-card">
+          <div class="work-image-wrap">
+            <img src="assets/images/project-water.svg" alt="आरओ वॉटर एटीएम">
+            <span class="work-status-badge badge-completed">पूर्ण (Completed)</span>
+          </div>
+          <div class="work-body">
+            <h3>RO शुद्ध जल प्रकल्प व स्मार्ट वॉटर एटीएम</h3>
+            <p>ग्रामस्थांना नाममात्र दरात (₹५ प्रति २० लिटर) २४ तास शुद्ध, क्षारमुक्त व थंड पिण्याचे पाणी उपलब्ध.</p>
+            <div class="work-progress-meta">
+              <span>प्रगती (Progress)</span>
+              <span>१००% पूर्ण</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 100%;"></div>
+            </div>
+            <div class="work-details-list">
+              <span><strong>मंजूर निधी:</strong> ₹१४.०० लाख</span>
+              <span><strong>निधी स्त्रोत:</strong> जल जीवन मिशन</span>
+              <span><strong>क्षमता:</strong> १०,००० लिटर/दिवस</span>
+              <span><strong>लाभार्थी:</strong> संपूर्ण गाव</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Solar Streetlighting -->
+        <div class="work-project-card">
+          <div class="work-image-wrap">
+            <img src="assets/images/project-solar.svg" alt="हाय-मास्ट सौर दिवे">
+            <span class="work-status-badge badge-completed">पूर्ण (Completed)</span>
+          </div>
+          <div class="work-body">
+            <h3>सर्व ७ प्रभागांत हाय-मास्ट व सौर पथदिवे</h3>
+            <p>गावातील सर्व मुख्य चौक व गल्ल्यांमध्ये १२.५ मीटर हाय-मास्ट आणि १२० सौर एलईडी पथदिवे बसवण्यात आले.</p>
+            <div class="work-progress-meta">
+              <span>प्रगती (Progress)</span>
+              <span>१००% पूर्ण</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 100%;"></div>
+            </div>
+            <div class="work-details-list">
+              <span><strong>मंजूर निधी:</strong> ₹८.७५ लाख</span>
+              <span><strong>निधी स्त्रोत:</strong> ग्रामनिधी / DPDC</span>
+              <span><strong>एकूण दिवे:</strong> १२० दिवे</span>
+              <span><strong>वार्षिक वीज बचत:</strong> ₹१.८० लाख</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Underground Drainage -->
+        <div class="work-project-card">
+          <div class="work-image-wrap">
+            <img src="assets/images/project-drainage.svg" alt="भूमिगत गटारे">
+            <span class="work-status-badge badge-ongoing">प्रगतीपथावर (Ongoing)</span>
+          </div>
+          <div class="work-body">
+            <h3>भूमिगत सांडपाणी गटारे व घनकचरा व्यवस्थापन</h3>
+            <p>गावात डासांचा प्रादुर्भाव रोखण्यासाठी बंदिस्त आरसीसी ड्रेनेज व ओला-सुका कचरा प्रक्रिया शेड बांधकाम.</p>
+            <div class="work-progress-meta">
+              <span>प्रगती (Progress)</span>
+              <span>८०% पूर्ण</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 80%;"></div>
+            </div>
+            <div class="work-details-list">
+              <span><strong>मंजूर निधी:</strong> ₹२८.५० लाख</span>
+              <span><strong>निधी स्त्रोत:</strong> स्वच्छ भारत मिशन (ग्रा.)</span>
+              <span><strong>अपेक्षित पूर्णता:</strong> नोव्हेंबर २०२६</span>
+              <span><strong>ठेकेदार:</strong> पंचवटी कन्स्ट्रक्शन्स</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Digital School -->
+        <div class="work-project-card">
+          <div class="work-image-wrap">
+            <img src="assets/images/project-school.svg" alt="डिजिटल शाळा">
+            <span class="work-status-badge badge-completed">पूर्ण (Completed)</span>
+          </div>
+          <div class="work-body">
+            <h3>आदर्श डिजिटल शाळा व ग्राम वाचनालय</h3>
+            <p>जि. प. प्राथमिक शाळेत स्मार्ट इंटरअॅक्टिव्ह टीव्ही पॅनेल्स, सायन्स लॅब, संगणक कक्ष व स्पर्धा परीक्षा वाचनालय.</p>
+            <div class="work-progress-meta">
+              <span>प्रगती (Progress)</span>
+              <span>१००% पूर्ण</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 100%;"></div>
+            </div>
+            <div class="work-details-list">
+              <span><strong>मंजूर निधी:</strong> ₹१६.०० लाख</span>
+              <span><strong>निधी स्त्रोत:</strong> CSR व ग्राम निधी</span>
+              <span><strong>विद्यार्थी संख्या:</strong> २८० विद्यार्थी</span>
+              <span><strong>सुविधा:</strong> ई-लर्निंग, वायफाय</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Open Gym & Sports -->
+        <div class="work-project-card">
+          <div class="work-image-wrap">
+            <img src="assets/images/project-gym.svg" alt="खुली व्यायामशाळा">
+            <span class="work-status-badge badge-completed">पूर्ण (Completed)</span>
+          </div>
+          <div class="work-body">
+            <h3>खुले व्यायामशाळा (Open Gym) व क्रीडांगण</h3>
+            <p>गावातील युवक, युवती व ज्येष्ठांच्या आरोग्यासाठी आधुनिक ओपन जीम साहित्य व जॉगिंग ट्रॅकची निर्मिती.</p>
+            <div class="work-progress-meta">
+              <span>प्रगती (Progress)</span>
+              <span>१००% पूर्ण</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 100%;"></div>
+            </div>
+            <div class="work-details-list">
+              <span><strong>मंजूर निधी:</strong> ₹७.५० लाख</span>
+              <span><strong>निधी स्त्रोत:</strong> क्रीडा विकास निधी</span>
+              <span><strong>साहित्य:</strong> १२ प्रकारचे उपकरणे</span>
+              <span><strong>स्थान:</strong> मारुती मंदिर परिसर</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Photo Gallery Preview -->
+      <div class="gallery-section-wrap">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.75rem; margin-bottom:1.25rem;">
+          <h3 style="margin:0;">📸 विकासकामे फोटो गॅलरी (Village Development Gallery)</h3>
+          <button class="btn btn-sm btn-green admin-inline-btn" id="btnSectionAddGallery">
+            ➕ गॅलरी फोटो जोडा / संपादन (Edit Gallery)
+          </button>
+        </div>
+        <div class="gallery-grid" id="galleryGridContainer">
+          <div class="gallery-thumbnail">
+            <img src="assets/images/project-road.svg" alt="सिमेंट रस्ते काम">
+            <div class="gallery-caption">प्रभाग १ सिमेंट काँक्रीट रस्ता व पेव्हर ब्लॉक</div>
+          </div>
+          <div class="gallery-thumbnail">
+            <img src="assets/images/project-water.svg" alt="शुद्ध पाणी प्रकल्प">
+            <div class="gallery-caption">नवीन RO पाणी प्रकल्प व वॉटर एटीएम</div>
+          </div>
+          <div class="gallery-thumbnail">
+            <img src="assets/images/project-solar.svg" alt="सौर हायमास्ट दिवा">
+            <div class="gallery-caption">चौकातील सौर हाय-मास्ट प्रकाश व्यवस्था</div>
+          </div>
+          <div class="gallery-thumbnail">
+            <img src="assets/images/project-school.svg" alt="डिजिटल शाळा">
+            <div class="gallery-caption">आदर्श प्राथमिक डिजिटल शाळा संकुल</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PUBLIC BENEFITS & TRANSPARENCY (जनहित व लोककल्याण)
+       ========================================================================== -->
+  <section class="section" id="benefits">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="secBenefitsTag">पारदर्शकता व लोककल्याण</span>
+        <h2 class="section-title" data-i18n="secBenefitsTitle">जनहित, लाभार्थी याद्या व नागरिक सनद</h2>
+        <p class="section-subtitle" data-i18n="secBenefitsSub">
+          गावातील योजनांचे पात्र लाभार्थी, नागरिक सनद आणि कर आकारणीचे पारदर्शक विवरण
+        </p>
+      </div>
+
+      <div class="benefits-tabs-wrap">
+        <div class="benefits-nav-pills">
+          <button class="benefit-nav-btn active" data-target="tabBeneficiaries">📋 मंजूर लाभार्थी यादी (२०२५-२६)</button>
+          <button class="benefit-nav-btn" data-target="tabCharter">📜 नागरिक सनद (Citizen Charter)</button>
+          <button class="benefit-nav-btn" data-target="tabTaxCalc">🧮 घरपट्टी व कर कॅल्क्युलेटर</button>
+          <button class="benefit-nav-btn" data-target="tabGramSabha">🏛️ ग्रामसभा इतिवृत्त व ठराव</button>
+        </div>
+
+        <!-- 1. Beneficiary Lists Tab -->
+        <div class="benefit-tab-pane active" id="tabBeneficiaries">
+          <div class="table-filter-bar">
+            <div>
+              <h4 style="font-size: 1.1rem; color: var(--primary); font-weight:700;">स्वीकृत लाभार्थ्यांची शोध सूची:</h4>
+              <p style="font-size: 0.82rem; color: var(--gray-medium);">तुमचे नाव किंवा प्रभाग टाकून यादीत नाव तपासा</p>
+            </div>
+            <input type="text" id="beneficiarySearchInput" class="table-search-input" placeholder="नाव, योजना किंवा प्रभाग शोधा...">
+          </div>
+
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>अनु. क्र.</th>
+                  <th>लाभार्थ्याचे नाव</th>
+                  <th>प्रभाग क्र.</th>
+                  <th>योजनेचे नाव</th>
+                  <th>मंजूर रक्कम / लाभ</th>
+                  <th>सद्यस्थिती</th>
+                </tr>
+              </thead>
+              <tbody id="beneficiaryTableBody">
+                <tr>
+                  <td>१</td>
+                  <td><strong>रवींद्र शांताराम देशमुख</strong></td>
+                  <td>प्रभाग १</td>
+                  <td>प्रधानमंत्री आवास योजना (PMAY)</td>
+                  <td>₹१,२०,००० (घरकुल)</td>
+                  <td><span class="table-badge table-badge-approved">हप्ता २ वितरित</span></td>
+                </tr>
+                <tr>
+                  <td>२</td>
+                  <td><strong>श्रीमती मंदाकिनी सुरेश पाटील</strong></td>
+                  <td>प्रभाग ३</td>
+                  <td>माझी लाडकी बहीण योजना</td>
+                  <td>₹१,५०० / महिना</td>
+                  <td><span class="table-badge table-badge-approved">स्वीकृत (Active)</span></td>
+                </tr>
+                <tr>
+                  <td>३</td>
+                  <td><strong>ज्ञानेश्वर विठ्ठल काळे</strong></td>
+                  <td>प्रभाग २</td>
+                  <td>कुसुम सौर कृषी पंप (५ HP)</td>
+                  <td>९०% सबसिडी</td>
+                  <td><span class="table-badge table-badge-approved">पंप बसवला</span></td>
+                </tr>
+                <tr>
+                  <td>४</td>
+                  <td><strong>श्रीमती कौशल्याबाई रामराव जाधव</strong></td>
+                  <td>प्रभाग ४</td>
+                  <td>संजय गांधी निराधार पेन्शन</td>
+                  <td>₹१,५०० / महिना</td>
+                  <td><span class="table-badge table-badge-approved">स्वीकृत</span></td>
+                </tr>
+                <tr>
+                  <td>५</td>
+                  <td><strong>भास्कर अंबादास चव्हाण</strong></td>
+                  <td>प्रभाग ५</td>
+                  <td>स्वच्छ भारत शौचालय अनुदान</td>
+                  <td>₹१२,०००</td>
+                  <td><span class="table-badge table-badge-approved">पूर्ण व तपासणी</span></td>
+                </tr>
+                <tr>
+                  <td>६</td>
+                  <td><strong>दीपक बबनराव वाघमारे</strong></td>
+                  <td>प्रभाग १</td>
+                  <td>जल जीवन मिशन नळ जोडणी</td>
+                  <td>मोफत जोडणी</td>
+                  <td><span class="table-badge table-badge-approved">नळ सुरू</span></td>
+                </tr>
+                <tr>
+                  <td>७</td>
+                  <td><strong>सुनील नारायण कदम</strong></td>
+                  <td>प्रभाग ७</td>
+                  <td>प्रधानमंत्री आवास योजना (PMAY)</td>
+                  <td>₹१,२०,००० (घरकुल)</td>
+                  <td><span class="table-badge table-badge-pending">कागदपत्र तपासणी</span></td>
+                </tr>
+                <tr>
+                  <td>८</td>
+                  <td><strong>श्रीमती छाया प्रभाकर गायकवाड</strong></td>
+                  <td>प्रभाग ६</td>
+                  <td>माझी लाडकी बहीण योजना</td>
+                  <td>₹१,५०० / महिना</td>
+                  <td><span class="table-badge table-badge-approved">स्वीकृत</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 2. Citizen Charter Tab -->
+        <div class="benefit-tab-pane" id="tabCharter">
+          <div class="table-responsive">
+            <table class="custom-table">
+              <thead>
+                <tr>
+                  <th>अ. क्र.</th>
+                  <th>सेवेचे नाव</th>
+                  <th>आवश्यक कागदपत्रे</th>
+                  <th>सेवा देण्याची मुदत</th>
+                  <th>सक्षम अधिकारी</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>१</td>
+                  <td><strong>जन्म नोंद व दाखला (नमुना ५)</strong></td>
+                  <td>रुग्णालय पावती, आई-वडिलांचे आधार कार्ड</td>
+                  <td>३ कार्यालयीन दिवस</td>
+                  <td>ग्रामसेवक / निबंधक</td>
+                </tr>
+                <tr>
+                  <td>२</td>
+                  <td><strong>मृत्यू नोंद व दाखला (नमुना ६)</strong></td>
+                  <td>डॉक्टरांचे प्रमाणपत्र, वारसाचे आधार</td>
+                  <td>३ कार्यालयीन दिवस</td>
+                  <td>ग्रामसेवक / निबंधक</td>
+                </tr>
+                <tr>
+                  <td>३</td>
+                  <td><strong>घरपट्टी / मिळकत उतारा (नमुना ८)</strong></td>
+                  <td>मिळकत क्रमांक / मागील पावती</td>
+                  <td>१ दिवस (तत्काळ)</td>
+                  <td>ग्रामपंचायत लिपिक</td>
+                </tr>
+                <tr>
+                  <td>४</td>
+                  <td><strong>रहिवासी दाखला</strong></td>
+                  <td>आधार कार्ड, रेशन कार्ड</td>
+                  <td>२ कार्यालयीन दिवस</td>
+                  <td>सरपंच / ग्रामसेवक</td>
+                </tr>
+                <tr>
+                  <td>५</td>
+                  <td><strong>वीज जोडणी / बांधकाम ना हरकत (NOC)</strong></td>
+                  <td>जागा मालकी पुरावा, थकबाकी पावती</td>
+                  <td>४ कार्यालयीन दिवस</td>
+                  <td>ग्रामपंचायत मंडळ</td>
+                </tr>
+                <tr>
+                  <td>६</td>
+                  <td><strong>नवीन नळ जोडणी</strong></td>
+                  <td>नमुना ८ उतारा, आधार कार्ड</td>
+                  <td>५ कार्यालयीन दिवस</td>
+                  <td>पाणीपुरवठा समिती</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 3. Tax Calculator Tab -->
+        <div class="benefit-tab-pane" id="tabTaxCalc">
+          <div class="tax-calculator-container">
+            <h3 style="font-size: 1.3rem; font-weight:800; color:var(--primary); margin-bottom: 0.4rem; text-align:center;">
+              घरपट्टी व पाणीपट्टी अंदाजित कर कॅल्क्युलेटर
+            </h3>
+            <p style="font-size: 0.85rem; color:var(--gray-medium); margin-bottom: 1.5rem; text-align:center;">
+              ग्रामपंचायतीच्या कर दर नियमानुसार तुमच्या घराचा वार्षिक कर त्वरित मोजा.
+            </p>
+
+            <div class="calc-grid">
+              <div class="calc-group">
+                <label>घराचे बांधकाम स्वरूप (Construction Type):</label>
+                <select id="taxPropType">
+                  <option value="kaccha">कच्चे घर (माती / कौलारू - ₹१.२०/SqFt)</option>
+                  <option value="pakka">पक्के घर (वीट / टीन शेड - ₹२.५०/SqFt)</option>
+                  <option value="rcc" selected>आरसीसी स्लॅब (RCC Slab - ₹४.००/SqFt)</option>
+                  <option value="commercial">व्यावसायिक दुकान / गाळा (₹६.५०/SqFt)</option>
+                </select>
+              </div>
+
+              <div class="calc-group">
+                <label>घराचे क्षेत्रफळ (Carpet Area in Sq. Ft.):</label>
+                <input type="number" id="taxArea" value="650" placeholder="उदा. 650">
+              </div>
+
+              <div class="calc-group" style="grid-column: span 2;">
+                <label>नळ जोडणी प्रकार (Water Connection):</label>
+                <select id="taxWaterType">
+                  <option value="none">नळ जोडणी नाही (₹०)</option>
+                  <option value="domestic" selected>घरगुती पिण्याचे पाणी (Domestic - ₹६००/वर्ष)</option>
+                  <option value="commercial">व्यावसायिक नळ जोडणी (₹१,५००/वर्ष)</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="text-align: center;">
+              <button class="btn btn-primary" id="btnCalculateTax">अंदाजित कर मोजा (Calculate)</button>
+            </div>
+
+            <div class="calc-result-box">
+              <h4>अंदाजित वार्षिक एकूण कर (Estimated Yearly Tax):</h4>
+              <div class="calc-amount" id="taxResultAmount">₹३,५९०</div>
+              <div id="taxBreakdownNote" style="font-size: 0.82rem; color: var(--gray-dark); margin-top: 0.4rem;">
+                मूळ घरपट्टी: ₹२,६०० | दिवाबत्ती व आरोग्य उपकर: ₹३९० | पाणीपट्टी: ₹६००
+                <br><small style="color:#16a34a; font-weight:bold;">वेळेत कर भरल्यास १०% सूट लागू होते!</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Gram Sabha Tab -->
+        <div class="benefit-tab-pane" id="tabGramSabha">
+          <div class="notices-grid" style="margin-top: 0.5rem;">
+            <div>
+              <h4 style="font-size: 1.15rem; font-weight:700; color:var(--primary); margin-bottom: 0.8rem;">
+                📄 अलीकडील ग्रामसभा ठराव (Resolutions):
+              </h4>
+              <ul class="notice-list">
+                <li class="notice-item">
+                  <div class="notice-meta">
+                    <h4>ग्रामसभा ठराव क्र. ४: जल जीवन मिशन पाणीपट्टी आकारणी</h4>
+                    <span>तारीख: १५ ऑगस्ट २०२६ • उपस्थित नागरिक: ३४२</span>
+                  </div>
+                  <button class="btn btn-sm btn-outline-primary" onclick="alert('ठराव प्रत डाऊनलोड झाली');">PDF प्रत 📥</button>
+                </li>
+                <li class="notice-item">
+                  <div class="notice-meta">
+                    <h4>ग्रामसभा ठराव क्र. ३: १५ वा वित्त आयोग वार्षिक कृती आराखडा</h4>
+                    <span>तारीख: १ मे २०२६ • मंजूर विकासकामे: ८</span>
+                  </div>
+                  <button class="btn btn-sm btn-outline-primary" onclick="alert('ठराव प्रत डाऊनलोड झाली');">PDF प्रत 📥</button>
+                </li>
+                <li class="notice-item">
+                  <div class="notice-meta">
+                    <h4>ग्रामसभा ठराव क्र. २: गावात प्लॅस्टिक बंदी व स्वच्छता मोहीम</h4>
+                    <span>तारीख: २६ जानेवारी २०२६ • सर्वानुमते मंजूर</span>
+                  </div>
+                  <button class="btn btn-sm btn-outline-primary" onclick="alert('ठराव प्रत डाऊनलोड झाली');">PDF प्रत 📥</button>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 style="font-size: 1.15rem; font-weight:700; color:var(--primary); margin-bottom: 0.8rem;">
+                📊 वार्षिक लेखापरीक्षण व बजेट (Audit & Budget):
+              </h4>
+              <ul class="notice-list">
+                <li class="notice-item">
+                  <div class="notice-meta">
+                    <h4>वार्षिक जमा-खर्च विवरण पत्र (२०२५-२६)</h4>
+                    <span>एकूण उत्पन्न: ₹१.२८ कोटी | एकूण खर्च: ₹१.१८ कोटी</span>
+                  </div>
+                  <button class="btn btn-sm btn-outline-primary" onclick="alert('ऑडिट अहवाल डाऊनलोड झाला');">अहवाल 📥</button>
+                </li>
+                <li class="notice-item">
+                  <div class="notice-meta">
+                    <h4>ग्रामपंचायत सामाजिक अंकेक्षण (Social Audit)</h4>
+                    <span>मनरेगा व घरकुल योजनेचे प्रत्यक्ष पाहणी प्रमाणपत्र</span>
+                  </div>
+                  <button class="btn btn-sm btn-outline-primary" onclick="alert('ऑडिट अहवाल डाऊनलोड झाला');">अहवाल 📥</button>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       GRIEVANCE REDRESSAL SECTION (तक्रार निवारण कक्ष)
+       ========================================================================== -->
+  <section class="section section-bg-alt" id="grievance">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="secGrievanceTag">जनसंवाद</span>
+        <h2 class="section-title" data-i18n="secGrievanceTitle">ऑनलाइन तक्रार व गाऱ्हाणी निवारण कक्ष</h2>
+        <p class="section-subtitle" data-i18n="secGrievanceSub">
+          गावातील पाणी, रस्ते, स्वच्छता किंवा दिवाबत्तीबाबतची समस्या थेट नोंदवा आणि पाठपुरावा करा.
+        </p>
+      </div>
+
+      <div class="grievance-wrapper">
+        <!-- Form Side -->
+        <div class="grievance-form-side">
+          <h3>तक्रार नोंदणी अर्ज (Register Complaint)</h3>
+          <p>आपली तक्रार थेट संबंधित विभाग प्रमुख व सरपंचांपर्यंत पोहोचेल.</p>
+
+          <form id="grievanceForm">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>नागरिकाचे पूर्ण नाव *</label>
+                <input type="text" id="grvName" required placeholder="उदा. रमेश पाटील">
+              </div>
+              <div class="form-group">
+                <label>मोबाईल क्रमांक *</label>
+                <input type="tel" id="grvMobile" required placeholder="उदा. 98XXXXXXXX">
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>समस्येचा प्रकार (Category) *</label>
+                <select id="grvCategory">
+                  <option value="पिण्याचे पाणी">🚰 पिण्याचे पाणी / नळ गळती</option>
+                  <option value="बंद पथदिवे">💡 बंद पथदिवे (Streetlights)</option>
+                  <option value="सांडपाणी व गटार">🪠 गटार तुंबणे / सांडपाणी समस्या</option>
+                  <option value="कचरा व स्वच्छता">🧹 कचरा संकलन / घाण स्वच्छता</option>
+                  <option value="रस्त्यावरील खड्डे">🛣️ रस्त्याची दुरुस्ती / खड्डे</option>
+                  <option value="इतर नागरी समस्या">📝 इतर नागरी तक्रार</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>प्रभाग क्रमांक (Ward) *</label>
+                <select id="grvWard">
+                  <option value="1">प्रभाग क्र. १</option>
+                  <option value="2">प्रभाग क्र. २</option>
+                  <option value="3">प्रभाग क्र. ३</option>
+                  <option value="4">प्रभाग क्र. ४</option>
+                  <option value="5">प्रभाग क्र. ५</option>
+                  <option value="6">प्रभाग क्र. ६</option>
+                  <option value="7">प्रभाग क्र. ७</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>समस्येचे सविस्तर वर्णन व ठिकाण (Details) *</label>
+              <textarea id="grvDetails" rows="3" required placeholder="ठिकाण (उदा. मारुती मंदिराजवळ, पोल क्र. ४) व समस्येचे स्वरूप सांगा..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              तक्रार नोंदवा (Submit Complaint)
+            </button>
+          </form>
+        </div>
+
+        <!-- Info & Track Side -->
+        <div class="grievance-info-side">
+          <div>
+            <h3>नागरिक सनद सेवा हमी (SLA)</h3>
+            <p>ग्रामपंचायत तपोवन प्रशासनाकडून खालील वेळेत समस्यांचे निवारण केले जाते:</p>
+            <ul class="sla-timeline-list">
+              <li><span class="sla-check">✓</span> <strong>पिण्याचे पाणी गळती:</strong> २४ तासांच्या आत निराकरण</li>
+              <li><span class="sla-check">✓</span> <strong>बंद पथदिवे:</strong> ४८ तासांच्या आत नवीन दिवा</li>
+              <li><span class="sla-check">✓</span> <strong>गटार तुंबणे व स्वच्छता:</strong> २४ तासांच्या आत सफाई</li>
+              <li><span class="sla-check">✓</span> <strong>रस्ता तात्पुरती दुरुस्ती:</strong> ७ दिवसांच्या आत</li>
+            </ul>
+          </div>
+
+          <div class="grievance-track-box">
+            <h4>तक्रार स्थिती तपासा (Track Status):</h4>
+            <div class="track-input-wrap">
+              <input type="text" id="trackGrievanceInput" placeholder="तक्रार क्र. टाका (उदा. GRV-TAP-101)...">
+              <button class="btn btn-sm btn-primary" id="btnTrackGrievance">शोधा</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       NOTICES & DOWNLOADS (सूचना फलक व नमुने)
+       ========================================================================== -->
+  <section class="section" id="notices">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">दस्तऐवज केंद्र</span>
+        <h2 class="section-title">सूचना फलक व अर्ज नमुने (Forms)</h2>
+        <p class="section-subtitle">
+          ग्रामपंचायतीच्या सर्व अधिकृत अर्जांचे विनामूल्य नमुने आणि महत्त्वाचे शासन निर्णय (GR)
+        </p>
+      </div>
+
+      <div class="notices-grid">
+        <!-- Application Forms -->
+        <div class="notice-box-card">
+          <h3>📥 डाऊनलोड अर्ज नमुने (Application Forms)</h3>
+          <ul class="notice-list">
+            <li class="notice-item">
+              <div class="notice-meta">
+                <h4>नमुना १ ते २४: सर्वसामान्य नागरिक अर्ज संच</h4>
+                <span>सर्व दाखल्यांसाठी एकत्रित फॉरमॅट • PDF (२.४ MB)</span>
+              </div>
+              <button class="btn btn-sm btn-outline-primary" onclick="alert('फॉर्म डाऊनलोड झाला!');">डाऊनलोड 📄</button>
+            </li>
+            <li class="notice-item">
+              <div class="notice-meta">
+                <h4>नवीन नळ जोडणी मागणी अर्ज</h4>
+                <span>जल जीवन मिशन अंतर्गत अधिकृत नमुना • PDF (४५० KB)</span>
+              </div>
+              <button class="btn btn-sm btn-outline-primary" onclick="alert('फॉर्म डाऊनलोड झाला!');">डाऊनलोड 📄</button>
+            </li>
+            <li class="notice-item">
+              <div class="notice-meta">
+                <h4>घर बांधकाम परवानगी / ना-हरकत अर्ज</h4>
+                <span>नकाशा व जागेचा तपशील जोडण्यासाठी • PDF (६२० KB)</span>
+              </div>
+              <button class="btn btn-sm btn-outline-primary" onclick="alert('फॉर्म डाऊनलोड झाला!');">डाऊनलोड 📄</button>
+            </li>
+            <li class="notice-item">
+              <div class="notice-meta">
+                <h4>माहिती अधिकार (RTI 2005) अर्ज नमुना</h4>
+                <span>ग्रामपंचायत माहिती अधिकाऱ्यांसाठी नमुना अ • PDF (३१० KB)</span>
+              </div>
+              <button class="btn btn-sm btn-outline-primary" onclick="alert('फॉर्म डाऊनलोड झाला!');">डाऊनलोड 📄</button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Latest Notices -->
+        <div class="notice-box-card">
+          <h3>📢 चालू जाहीर सूचना व निविदा (Tenders & Notices)</h3>
+          <ul class="notice-list">
+            <li class="notice-item">
+              <div class="notice-meta">
+                <h4>जाहीर निविदा: गावातील सौर पथदिवे वार्षिक देखभाल</h4>
+                <span>अंतिम तारीख: २० ऑक्टोबर २०२६ • निविदा क्र. ०४/२०२६</span>
+              </div>
+              <button class="btn btn-sm btn-outline-primary" onclick="alert('निविदा प्रत डाऊनलोड झाली');">निविदा 📋</button>
+            </li>
+            <li class="notice-item">
+              <div class="notice-meta">
+                <h4>राष्ट्रीय पल्स पोलिओ मोहीम - रविवार विशेष शिबीर</h4>
+                <span>० ते ५ वयोगटातील सर्व बालकांसाठी • प्राथमिक आरोग्य केंद्र</span>
+              </div>
+              <button class="btn btn-sm btn-outline-primary" onclick="alert('सूचना प्रत डाऊनलोड झाली');">पहा 👁️</button>
+            </li>
+            <li class="notice-item">
+              <div class="notice-meta">
+                <h4>घरपट्टी व पाणीपट्टी चालू वर्षाचा भरणा सूचना</h4>
+                <span>३१ मार्च पूर्वी भरणा करणाऱ्यांना ५% अतिरिक्त सूट लागू</span>
+              </div>
+              <button class="btn btn-sm btn-outline-primary" onclick="alert('सूचना प्रत डाऊनलोड झाली');">पहा 👁️</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT & EMERGENCY DIRECTORY (संपर्क व आपत्कालीन कक्ष)
+       ========================================================================== -->
+  <section class="section section-bg-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="secContactTag">आपत्कालीन व संपर्क</span>
+        <h2 class="section-title" data-i18n="secContactTitle">संपर्क व आपत्कालीन क्रमांक</h2>
+        <p class="section-subtitle" data-i18n="secContactSub">
+          ग्रामपंचायत कार्यालय आणि गावातील अत्यावश्यक सेवांशी थेट संपर्क साधा.
+        </p>
+      </div>
+
+      <!-- Emergency Hotline Grid -->
+      <div class="emergency-grid">
+        <div class="emergency-contact-card high-alert">
+          <div class="emergency-icon">🚑</div>
+          <h4>रुग्णवाहिका / आपत्कालीन</h4>
+          <p>२४ तास मोफत रुग्णवाहिका सेवा</p>
+          <a href="tel:108" class="emergency-num-btn">📞 १०८ वर कॉल करा</a>
+        </div>
+        <div class="emergency-contact-card high-alert">
+          <div class="emergency-icon">👮</div>
+          <h4>पोलीस पाटील व पोलीस</h4>
+          <p>गाव पोलीस पाटील / पोलीस ठाणे</p>
+          <a href="tel:112" class="emergency-num-btn">📞 ११२ / ९८२२००९९००</a>
+        </div>
+        <div class="emergency-contact-card">
+          <div class="emergency-icon">⚡</div>
+          <h4>महावितरण वीज उपकेंद्र</h4>
+          <p>वीज पुरवठा खंडित तक्रार</p>
+          <a href="tel:1912" class="emergency-num-btn" style="background: #2563eb;">📞 १९१२ / १८००-२१२-३४३५</a>
+        </div>
+        <div class="emergency-contact-card">
+          <div class="emergency-icon">🏥</div>
+          <h4>आरोग्य सेविका / आशा वर्कर</h4>
+          <p>प्राथमिक आरोग्य उपकेंद्र तपोवन</p>
+          <a href="tel:9423001122" class="emergency-num-btn" style="background: #15803d;">📞 ९४२३००११२२</a>
+        </div>
+      </div>
+
+      <!-- Office Info & Map Row -->
+      <div class="contact-office-grid">
+        <div class="office-info-card">
+          <h3>ग्रामपंचायत कार्यालय तपोवन</h3>
+          <ul class="office-details-list">
+            <li>
+              <span class="office-icon-bullet">📍</span>
+              <div>
+                <strong>पत्ता (Address):</strong><br>
+                ग्रामपंचायत कार्यालय भवन, मुख्य चौक, मु. पो. तपोवन,<br>
+                तालुका व जिल्हा प्रशासन, महाराष्ट्र राज्य - ४४४००१
+              </div>
+            </li>
+            <li>
+              <span class="office-icon-bullet">🕒</span>
+              <div>
+                <strong>कार्यालयीन वेळ (Office Hours):</strong><br>
+                सोमवार ते शनिवार: सकाळी १०:०० ते संध्याकाळी ५:४५<br>
+                (दुसरा व चौथा शनिवार आणि सार्वजनिक सुट्ट्या बंद)
+              </div>
+            </li>
+            <li>
+              <span class="office-icon-bullet">✉️</span>
+              <div>
+                <strong>अधिकृत ई-मेल (Email):</strong><br>
+                <a href="mailto:grampanchayat.tapowan@gov.in" style="color:var(--blue); font-weight:600;">grampanchayat.tapowan@gov.in</a>
+              </div>
+            </li>
+            <li>
+              <span class="office-icon-bullet">📞</span>
+              <div>
+                <strong>कार्यालय दूरध्वनी (Phone):</strong><br>
+                ०७२१-२५६७८९० / मो. ९८२२००५५६६
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Village Interactive Map / Location Box -->
+        <div class="map-placeholder-card">
+          <div class="map-card-inner">
+            <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">📍🗺️</div>
+            <h4 style="font-size: 1.1rem; color: var(--primary); font-weight:700;">तपोवन ग्रामपंचायत स्थान</h4>
+            <p style="font-size: 0.8rem; color: var(--gray-medium); margin: 0.35rem 0 1rem;">
+              तालुका मुख्यालयापासून १२ किमी अंतरावर राज्य महामार्ग क्रमांक १८ वर स्थित.
+            </p>
+            <a href="https://maps.google.com" target="_blank" class="btn btn-primary btn-sm">
+              Google Maps वर पहा →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SITE FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-col footer-about">
+          <h4>ग्रामपंचायत तपोवन</h4>
+          <p>
+            डिजिटल इंडिया, आपले सरकार आणि स्वच्छ भारत अभियानांतर्गत विकसित केलेले अधिकृत ई-प्रशासन पोर्टल. पारदर्शक व जनतेभिमुख ग्रामीण विकासासाठी कटिबद्ध.
+          </p>
+          <div style="font-size: 0.82rem; color: #94a3b8;">
+            ISO 9001:2015 मानांकित ग्रामपंचायत • समृद्ध ग्राम पुरस्कार विजेते
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>महत्त्वाचे दुवे</h4>
+          <ul class="footer-links-list">
+            <li><a href="#services">नागरी दाखले</a></li>
+            <li><a href="#yojna">शासकीय योजना</a></li>
+            <li><a href="#works">विकासकामे प्रगती</a></li>
+            <li><a href="#benefits">मंजूर लाभार्थी यादी</a></li>
+            <li><a href="#benefits">नागरिक सनद</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>शासकीय योजना पोर्टल्स</h4>
+          <ul class="footer-links-list">
+            <li><a href="https://mksp.gov.in/" target="_blank">महिला शेतकरी (MKSP) ↗</a></li>
+            <li><a href="https://mahadbt.maharashtra.gov.in/farmer/login/login" target="_blank">महाडीबीटी शेतकरी लॉगिन ↗</a></li>
+            <li><a href="https://agristack.gov.in/" target="_blank">अॅग्रीस्टॅक (AgriStack) ↗</a></li>
+            <li><a href="https://digitalseva.csc.gov.in/" target="_blank">सीएससी डिजिटल सेवा ↗</a></li>
+            <li><a href="https://mahabocw.in/" target="_blank">महाबीओसीडब्ल्यू कामगार ↗</a></li>
+            <li><a href="https://beneficiary.nha.gov.in/" target="_blank">आयुष्मान भारत (PM-JAY) ↗</a></li>
+            <li><a href="https://bhulekh.mahabhumi.gov.in/" target="_blank">महाभूलेख ७/१२ व ८-अ ↗</a></li>
+            <li><a href="https://rcms.mahafood.gov.in/" target="_blank">आरसीएमएस रेशन कार्ड ↗</a></li>
+            <li><a href="https://aaplesarkar.mahaonline.gov.in/" target="_blank">महाऑनलाइन आपले सरकार ↗</a></li>
+            <li><a href="https://mahabms.maharashtra.gov.in/" target="_blank">महाबीएमएस प्रणाली ↗</a></li>
+            <li><a href="https://www.onlineservices.nsdl.com/paam/endUserRegisterContact.html" target="_blank">पॅन कार्ड सेवा (PAN) ↗</a></li>
+            <li><a href="https://sarkarivigyapan.com/" target="_blank">सरकारी विज्ञापन पोर्टल ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>कार्यालय संपर्क</h4>
+          <div style="font-size: 0.85rem; line-height: 1.7; color: #cbd5e1;">
+            ग्रामपंचायत भवन, तपोवन<br>
+            जि. महाराष्ट्र - ४४४००१<br>
+            📞 ०७२१-२५६७८९०<br>
+            ✉️ grampanchayat.tapowan@gov.in
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>
+          © २०२६ ग्रामपंचायत तपोवन (महाराष्ट्र शासन). सर्व हक्क राखीव.
+        </div>
+        <div style="display: flex; gap: 1rem;">
+          <a href="#home">गोपनीयता धोरण (Privacy Policy)</a>
+          <a href="#home">नियम व अटी (Terms)</a>
+          <a href="#home">माहिती अधिकार (RTI)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODALS: SERVICE APPLICATION, TRACKING & GALLERY
+       ========================================================================== -->
+  <!-- 1. Service Application Modal -->
+  <div class="modal-overlay" id="serviceApplyModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modalServiceTitle">नागरी सेवा अर्ज</h3>
+        <button class="modal-close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="serviceApplicationForm">
+          <input type="hidden" id="modalServiceNameInput">
+          
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>अर्जदाराचे पूर्ण नाव (Full Name) *</label>
+              <input type="text" id="appApplicantName" required placeholder="उदा. रमेश विष्णू देशमुख">
+            </div>
+            <div class="form-group">
+              <label>मोबाईल क्रमांक (Mobile Number) *</label>
+              <input type="tel" id="appMobile" required placeholder="उदा. 9822XXXXXX">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>आधार क्रमांक (Aadhaar Number) *</label>
+              <input type="text" id="appAadhaar" required maxlength="12" placeholder="१२ अंकी आधार क्र.">
+            </div>
+            <div class="form-group">
+              <label>प्रभाग क्रमांक (Ward Number) *</label>
+              <select id="appWard">
+                <option value="1">प्रभाग १</option>
+                <option value="2">प्रभाग २</option>
+                <option value="3">प्रभाग ३</option>
+                <option value="4">प्रभाग ४</option>
+                <option value="5">प्रभाग ५</option>
+                <option value="6">प्रभाग ६</option>
+                <option value="7">प्रभाग ७</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>घर क्रमांक / पत्ता (Residential Address) *</label>
+            <input type="text" id="appAddress" required placeholder="उदा. घर क्र. १२४, मुख्य गल्ली, तपोवन">
+          </div>
+
+          <div class="form-group">
+            <label>दाखल्याचे कारण किंवा शेरा (Purpose / Remarks)</label>
+            <textarea id="appPurpose" rows="2" placeholder="उदा. शैक्षणिक कारणासाठी / बँक खात्यासाठी..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label>कागदपत्रे अपलोड (Upload Aadhaar / Proof - PDF/JPG)</label>
+            <input type="file" id="appFile" accept=".pdf,.jpg,.jpeg,.png">
+            <small style="color:var(--gray-medium);">कमाल आकार: ५ MB (WhatsApp वर कागदपत्रे थेट पाठवता येतील)</small>
+          </div>
+
+          <div style="padding:0.65rem 0.85rem; background:#ecfdf5; border:1px solid #86efac; border-radius:var(--radius-sm); font-size:0.82rem; color:#065f46; margin-bottom:0.75rem;">
+            💬 <strong>WhatsApp थेट अर्ज प्रणाली:</strong> अर्ज सादर केल्यानंतर संपूर्ण माहिती ग्रामपंचायतीच्या अधिकृत WhatsApp क्रमांकावर (<strong>7276700572</strong>) पाठवली जाईल.
+          </div>
+
+          <div class="modal-footer" style="padding-left: 0; padding-right: 0;">
+            <button type="button" class="btn btn-sm btn-outline-primary modal-close-btn">रद्द करा</button>
+            <button type="submit" class="btn btn-sm btn-green">💬 अर्ज सादर करा व WhatsApp वर पाठवा</button>
+          </div>
+        </form>
+
+        <div id="applicationReceiptResult" style="display: none;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Application Tracking Result Modal -->
+  <div class="modal-overlay" id="trackingResultModal">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3>अर्जाची थेट सद्यस्थिती (Application Live Status)</h3>
+        <button class="modal-close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" id="trackingModalContent">
+        <!-- Injected dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Gallery Preview Lightbox Modal -->
+  <div class="modal-overlay" id="galleryPreviewModal">
+    <div class="modal-dialog" style="max-width: 800px;">
+      <div class="modal-header">
+        <h3 id="galleryPreviewTitle">विकासकाम छायाचित्र</h3>
+        <button class="modal-close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body" style="text-align: center; padding: 1rem;">
+        <img id="galleryPreviewImg" src="" alt="विकासकाम" style="max-height: 500px; width: auto; margin: 0 auto; border-radius: 8px;">
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       ADMIN FLOATING BAR & EDIT MODALS (प्रशासन व संपादन प्रणाली)
+       ========================================================================== -->
+
+  <!-- Floating Admin Toolbar -->
+  <div class="admin-floating-bar" id="adminFloatingBar">
+    <span style="display:flex; align-items:center; gap:0.4rem; font-weight:700;">
+      <span style="color:#22c55e;">●</span> ॲडमिन मोड चालू
+    </span>
+    <button class="btn btn-sm btn-primary" id="btnAdminOpenDashboard">🎛️ डॅशबोर्ड</button>
+    <button class="btn btn-sm btn-green" id="btnAdminApplicationsFloat">📥 सर्व अर्ज (<span id="floatAppsCountBadge">0</span>)</button>
+    <button class="btn btn-sm btn-green" id="btnAdminWorksFloat">🏗️ कामे व गॅलरी</button>
+    <button class="btn btn-sm btn-green" id="btnAdminAddYojnaFloat">➕ नवीन योजना</button>
+    <button class="btn btn-sm btn-outline-primary" style="color:#fff; border-color:rgba(255,255,255,0.4);" id="btnAdminChangePassFloat">🔐 पासवर्ड बदला</button>
+    <button class="btn btn-sm btn-secondary" id="btnAdminSaveAll">💾 सेव्ह करा</button>
+    <button class="btn btn-sm btn-outline-primary" style="color:#fff; border-color:#dc2626; background:rgba(220,38,38,0.3);" id="btnAdminExitMode">🚪 बाहेर पडा (Logout)</button>
+  </div>
+
+  <!-- 4. Admin PIN Login Modal -->
+  <div class="modal-overlay" id="adminLoginPinModal">
+    <div class="modal-dialog" style="max-width: 440px;">
+      <div class="modal-header">
+        <h3>🔒 केवळ अधिकृत प्रशासक लॉगिन (Admin Only)</h3>
+        <button class="modal-close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div style="text-align:center; margin-bottom:1.25rem;">
+          <div style="width:52px; height:52px; margin:0 auto 0.6rem; background:rgba(234,88,12,0.1); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.7rem;">
+            🛡️
+          </div>
+          <p style="font-size: 0.88rem; color: var(--gray-medium); margin:0;">
+            वेबसाइटमधील सरपंच, उपसरपंच, योजना किंवा आकडेवारी केवळ <strong>अधिकृत प्रशासक (Admin)</strong> च संपादित करू शकतात.
+          </p>
+        </div>
+
+        <form id="adminLoginForm">
+          <div class="form-group">
+            <label for="adminPinInput">प्रशासक पासवर्ड / पिन (Admin Password) *</label>
+            <div style="position:relative;">
+              <input type="password" id="adminPinInput" required placeholder="पासवर्ड प्रविष्ट करा" style="padding-right:2.5rem;" autocomplete="current-password">
+              <button type="button" id="btnToggleLoginPinEye" style="position:absolute; right:0.5rem; top:50%; transform:translateY(-50%); background:none; border:none; cursor:pointer; font-size:1.1rem; color:var(--gray-medium);" title="पासवर्ड पहा/लपवा">
+                👁️
+              </button>
+            </div>
+            <small style="font-size:0.75rem; color:var(--gray-medium); margin-top:0.35rem; display:block;">
+              * केवळ अधिकृत ग्रामपंचायत प्रशासक / कर्मचाऱ्यांसाठी.
+            </small>
+          </div>
+
+          <div id="adminLoginErrorAlert" style="display:none; padding:0.6rem 0.85rem; border-radius:var(--radius-sm); font-size:0.84rem; margin-bottom:1rem; background:#fee2e2; color:#991b1b; border:1px solid #fca5a5;"></div>
+
+          <div style="margin-top: 1.2rem;">
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              🔐 अधिकृत लॉगिन करा (Unlock Edit Mode)
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Edit Specific Leader Modal -->
+  <div class="modal-overlay" id="editLeaderModal">
+    <div class="modal-dialog" style="max-width: 580px;">
+      <div class="modal-header">
+        <h3 id="leaderEditModalTitle">पदाधिकारी माहिती संपादन</h3>
+        <button class="modal-close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="editLeaderForm">
+          <input type="hidden" id="editLeaderIdInput">
+          
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>पदनाम (Role / Designation) *</label>
+              <input type="text" id="editLeaderRoleInput" required placeholder="उदा. सरपंच / उपसरपंच">
+            </div>
+            <div class="form-group">
+              <label>पूर्ण नाव (Full Name) *</label>
+              <input type="text" id="editLeaderNameInput" required placeholder="उदा. श्रीमती सुनिताताई देशमुख">
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label>संपर्क क्रमांक (Mobile Number) *</label>
+              <input type="tel" id="editLeaderPhoneInput" required placeholder="उदा. 9822001122">
+            </div>
+            <div class="form-group">
+              <label>फोटो URL किंवा आयकॉन पाथ *</label>
+              <input type="text" id="editLeaderPhotoInput" required placeholder="assets/images/sarpanch.svg">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>संदेश किंवा परिचय (Message / Bio) *</label>
+            <textarea id="editLeaderDescInput" rows="3" required placeholder="पदाधिकाऱ्यांचा गाव विकासाबाबत संदेश..."></textarea>
+          </div>
+
+          <div class="modal-footer" style="padding-left:0; padding-right:0;">
+            <button type="button" class="btn btn-sm btn-outline-primary modal-close-btn">रद्द करा</button>
+            <button type="submit" class="btn btn-sm btn-primary">बदल जतन करा (Save)</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Comprehensive Admin Dashboard Modal -->
+  <div class="modal-overlay" id="adminDashboardModal">
+    <div class="modal-dialog admin-modal-dialog">
+      <div class="modal-header">
+        <h3>⚙️ ग्रामपंचायत प्रशासन व संपादन केंद्र (Admin Dashboard)</h3>
+        <button class="modal-close-btn" aria-label="Close">&times;</button>
+      </div>
+      <div class="modal-body">
+        <!-- Admin Navigation Tabs -->
+        <div class="admin-nav-tabs">
+          <button class="admin-tab-btn active" data-target-tab="tabLeadership">👨‍💼 गाव कारभारी (Leadership)</button>
+          <button class="admin-tab-btn" data-target-tab="tabApplications">📥 आलेले अर्ज (<span id="tabAppsCountBadge">0</span>)</button>
+          <button class="admin-tab-btn" data-target-tab="tabYojnas">🏛️ शासकीय योजना (Yojna Management)</button>
+          <button class="admin-tab-btn" data-target-tab="tabWorksGallery">🏗️ विकासकामे व गॅलरी (Works &amp; Gallery)</button>
+          <button class="admin-tab-btn" data-target-tab="tabStats">📊 गाव आकडेवारी व सूचना (Stats & Ticker)</button>
+          <button class="admin-tab-btn" data-target-tab="tabSecurity">🔐 पासवर्ड बदला (Password & Security)</button>
+          <button class="admin-tab-btn" data-target-tab="tabBackup">💾 बॅकअप व रिसेट (Backup & Reset)</button>
+        </div>
+
+        <!-- Tab 1: Leadership Management -->
+        <div class="admin-tab-content-pane active" id="tabLeadership">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.2rem; flex-wrap:wrap; gap:0.6rem;">
+            <div>
+              <h4 style="font-size:1.15rem; color:var(--primary); font-weight:800;">सरपंच, उपसरपंच व कर्मचारी व्यवस्थापन</h4>
+              <p style="font-size:0.82rem; color:var(--gray-medium);">गावातील कोणत्याही पदाधिकाऱ्याचे नाव, फोटो, फोन नंबर व संदेश एका क्लिकवर बदला.</p>
+            </div>
+          </div>
+
+          <!-- Existing Leaders List -->
+          <div id="adminLeadershipList" style="margin-bottom:1.5rem;"></div>
+
+          <!-- Add New Custom Member Box -->
+          <div class="admin-form-container">
+            <h4 style="font-size:1rem; font-weight:700; color:var(--primary); margin-bottom:0.8rem;">
+              ➕ नवीन प्रतिनिधी / कर्मचारी जोडा (Add New Member)
+            </h4>
+            <form id="adminAddLeaderForm">
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>पदनाम (उदा. तंटामुक्ती अध्यक्ष / संगणक परिचालक / सदस्य) *</label>
+                  <input type="text" id="newLeaderRole" required placeholder="उदा. ग्रामपंचायत सदस्य">
+                </div>
+                <div class="form-group">
+                  <label>पूर्ण नाव *</label>
+                  <input type="text" id="newLeaderName" required placeholder="उदा. श्री. संतोष प्रकाश शिंदे">
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>मोबाईल क्रमांक *</label>
+                  <input type="tel" id="newLeaderPhone" required placeholder="उदा. 9822XXXXXX">
+                </div>
+                <div class="form-group">
+                  <label>फोटो पाथ / URL (पर्यायी)</label>
+                  <input type="text" id="newLeaderPhoto" placeholder="assets/images/upsarpanch.svg">
+                </div>
+              </div>
+              <div class="form-group">
+                <label>संदेश किंवा परिचय *</label>
+                <textarea id="newLeaderDesc" rows="2" required placeholder="गावाच्या सेवेसाठी नेहमी तत्पर..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-sm btn-green">
+                नवीन प्रतिनिधी समाविष्ट करा
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Tab: Collected Application Queries & Certificate Status -->
+        <div class="admin-tab-content-pane" id="tabApplications">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-wrap:wrap; gap:0.75rem;">
+            <div>
+              <h4 style="font-size:1.15rem; color:var(--primary); font-weight:800; margin:0;">
+                📥 आलेले नागरी सेवा व दाखला अर्ज (All Citizen Queries)
+              </h4>
+              <p style="font-size:0.82rem; color:var(--gray-medium); margin:0.2rem 0 0;">
+                नागरिकांनी भरलेले सर्व अर्ज येथे एकत्रित दिसतात. काम पूर्ण झाल्यावर <strong>'Success'</strong> वर क्लिक करून अर्जदाराच्या WhatsApp वर दाखला तयार असल्याचा संदेश पाठवा.
+              </p>
+            </div>
+            <div style="display:flex; gap:0.4rem; flex-wrap:wrap;" id="adminAppsFilterGroup">
+              <button type="button" class="btn btn-sm btn-primary admin-apps-filter-btn active" data-app-filter="all">सर्व (<span id="appsFilterCountAll">0</span>)</button>
+              <button type="button" class="btn btn-sm btn-outline-primary admin-apps-filter-btn" data-app-filter="pending">⏳ प्रलंबित (<span id="appsFilterCountPending">0</span>)</button>
+              <button type="button" class="btn btn-sm btn-outline-primary admin-apps-filter-btn" data-app-filter="success">✅ पूर्ण / Success (<span id="appsFilterCountSuccess">0</span>)</button>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom:1rem;">
+            <input type="text" id="adminAppsSearchInput" placeholder="🔍 नाव, मोबाईल क्रमांक, सेवा किंवा संदर्भ क्र. (TAP-SRV-...) ने शोधा..." style="width:100%; padding:0.55rem 0.85rem; border:1px solid var(--border-color); border-radius:var(--radius-sm);">
+          </div>
+
+          <div id="adminApplicationsList" style="max-height: 460px; overflow-y: auto; padding-right: 0.35rem;"></div>
+        </div>
+
+        <!-- Tab 2: Yojna Management (Add / Edit / Remove) -->
+        <div class="admin-tab-content-pane" id="tabYojnas">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.2rem; flex-wrap:wrap; gap:0.6rem;">
+            <div>
+              <h4 style="font-size:1.15rem; color:var(--primary); font-weight:800;">शासकीय योजना व्यवस्थापन (Yojna Management)</h4>
+              <p style="font-size:0.82rem; color:var(--gray-medium);">नवीन योजना जोडा, विद्यमान योजनेत बदल करा किंवा योजना हटवा.</p>
+            </div>
+            <button class="btn btn-sm btn-green" onclick="openYojnaAddForm()">
+              ➕ नवीन योजना जोडा (Add Scheme)
+            </button>
+          </div>
+
+          <!-- Yojna Add / Edit Form Container -->
+          <div class="admin-form-container" id="yojnaEditFormContainer" style="display:none; border-left: 4px solid var(--saffron);">
+            <h4 id="yojnaFormTitle" style="font-size:1.05rem; font-weight:800; color:var(--primary); margin-bottom:0.85rem;">
+              ➕ नवीन शासकीय योजना जोडा
+            </h4>
+            <form id="yojnaEditForm">
+              <input type="hidden" id="yojnaFormIdInput">
+              
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>योजनेचे नाव (Scheme Title) *</label>
+                  <input type="text" id="yojnaInputTitle" required placeholder="उदा. मुख्यमंत्री बळीराजा मोफत वीज योजना">
+                </div>
+                <div class="form-group">
+                  <label>प्रवर्ग (Category) *</label>
+                  <select id="yojnaInputCategory">
+                    <option value="agri">कृषी व शेतकरी (Agri)</option>
+                    <option value="women">महिला व बालकल्याण (Women)</option>
+                    <option value="housing">घरकुल (Housing)</option>
+                    <option value="sanitation">पाणी व स्वच्छता (Sanitation)</option>
+                    <option value="social">सामाजिक न्याय (Social)</option>
+                    <option value="portals">डिजिटल पोर्टल्स व सेवा (Portals)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>कॅटेगरी बॅज मजकूर (उदा. शेतकरी कल्याण / महिला कल्याण) *</label>
+                  <input type="text" id="yojnaInputBadge" required placeholder="उदा. कृषी योजना (Agri)">
+                </div>
+                <div class="form-group">
+                  <label>मुख्य लाभ / अनुदान (Benefit Tag) *</label>
+                  <input type="text" id="yojnaInputBenefit" required placeholder="उदा. दरमहा ₹१,५०० / मोफत वीज">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>योजनेची सविस्तर माहिती (Description) *</label>
+                <textarea id="yojnaInputDesc" rows="2" required placeholder="योजनेचे स्वरूप, कोणासाठी आहे व काय लाभ मिळतो..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label>पात्रता निकष व वैशिष्ट्ये (Highlights / Criteria) *</label>
+                <textarea id="yojnaInputHighlights" rows="2" required placeholder="पात्रता अटी, कागदपत्रे व आवश्यक नियम..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label>अधिकृत वेबसाइट लिंक (Official Link URL - पर्यायी)</label>
+                <input type="url" id="yojnaInputLink" placeholder="https://example.gov.in">
+              </div>
+
+              <div style="display:flex; gap:0.5rem; justify-content:flex-end;">
+                <button type="button" class="btn btn-sm btn-outline-primary" onclick="document.getElementById('yojnaEditFormContainer').style.display='none';">रद्द करा</button>
+                <button type="submit" class="btn btn-sm btn-primary" id="yojnaFormSubmitBtn">योजना समाविष्ट करा</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Yojna Table List -->
+          <div id="adminYojnaList" style="max-height: 480px; overflow-y: auto; padding-right: 0.35rem;"></div>
+        </div>
+
+        <!-- Tab: Works & Village Development Gallery Management -->
+        <div class="admin-tab-content-pane" id="tabWorksGallery">
+          <!-- 1. Works Summary Overview Form -->
+          <div class="admin-form-container" style="border-left: 4px solid var(--blue); margin-bottom: 1.5rem;">
+            <h4 style="font-size:1.05rem; font-weight:800; color:var(--primary); margin-bottom:0.75rem;">
+              📊 विकासकामे मुख्य आकडेवारी (Works Summary Stats)
+            </h4>
+            <form id="adminWorksSummaryForm">
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>एकूण खर्च केलेला निधी:</label>
+                  <input type="text" id="adminWorkSumFund" required placeholder="उदा. ₹१.४५ कोटी">
+                </div>
+                <div class="form-group">
+                  <label>पूर्ण झालेली विकासकामे:</label>
+                  <input type="text" id="adminWorkSumDone" required placeholder="उदा. १८ कामे">
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>सध्या सुरू असलेली कामे:</label>
+                  <input type="text" id="adminWorkSumOngoing" required placeholder="उदा. ४ कामे">
+                </div>
+                <div class="form-group">
+                  <label>सौर ऊर्जा व्याप्ती:</label>
+                  <input type="text" id="adminWorkSumSolar" required placeholder="उदा. १००% वॉर्ड">
+                </div>
+              </div>
+              <button type="submit" class="btn btn-sm btn-primary">💾 विकासकामे आकडेवारी सेव्ह करा</button>
+            </form>
+          </div>
+
+          <!-- 2. Works Projects Management -->
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.9rem; flex-wrap:wrap; gap:0.6rem;">
+            <div>
+              <h4 style="font-size:1.15rem; color:var(--primary); font-weight:800; margin:0;">🏗️ विकासकामे व प्रकल्प (Works &amp; Projects)</h4>
+              <p style="font-size:0.82rem; color:var(--gray-medium); margin:0.2rem 0 0;">नवीन विकासकाम जोडा, प्रगती % बदला किंवा विद्यमान काम संपादित करा / हटवा.</p>
+            </div>
+            <button type="button" class="btn btn-sm btn-green" onclick="openWorkAddForm()">
+              ➕ नवीन विकासकाम जोडा (Add Work)
+            </button>
+          </div>
+
+          <div class="admin-form-container" id="workEditFormContainer" style="display:none; border-left: 4px solid var(--saffron); margin-bottom: 1.25rem;">
+            <h4 id="workFormTitle" style="font-size:1.05rem; font-weight:800; color:var(--primary); margin-bottom:0.85rem;">
+              ➕ नवीन विकासकाम जोडा
+            </h4>
+            <form id="workEditForm">
+              <input type="hidden" id="workFormIdInput">
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>कामाचे शीर्षक (Project Title) *</label>
+                  <input type="text" id="workInputTitle" required placeholder="उदा. मुख्य रस्ता सिमेंट काँक्रीट रस्ता">
+                </div>
+                <div class="form-group">
+                  <label>सद्यस्थिती (Status) *</label>
+                  <select id="workInputStatusType" required>
+                    <option value="completed">पूर्ण (Completed)</option>
+                    <option value="ongoing">प्रगतीपथावर (Ongoing)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>प्रगती टक्केवारी (Progress %) *</label>
+                  <input type="number" id="workInputProgress" min="0" max="100" required value="100" placeholder="0 ते 100">
+                </div>
+                <div class="form-group">
+                  <label>प्रगती मजकूर (उदा. १००% पूर्ण / ८०% पूर्ण) *</label>
+                  <input type="text" id="workInputProgressText" required placeholder="उदा. १००% पूर्ण">
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>मंजूर निधी (Fund) *</label>
+                  <input type="text" id="workInputFund" required placeholder="उदा. ₹२२.५० लाख">
+                </div>
+                <div class="form-group">
+                  <label>निधी स्त्रोत (Source) *</label>
+                  <input type="text" id="workInputSource" required placeholder="उदा. १५ वा वित्त आयोग">
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>तपशील ३ (उदा. वर्ष: २०२४-२५ किंवा क्षमता) *</label>
+                  <input type="text" id="workInputDetail3" required placeholder="उदा. वर्ष: २०२५-२६">
+                </div>
+                <div class="form-group">
+                  <label>तपशील ४ (उदा. ठेकेदार किंवा लाभार्थी) *</label>
+                  <input type="text" id="workInputDetail4" required placeholder="उदा. ठेकेदार: श्री समर्थ इन्फ्रा">
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>फोटो पाथ किंवा इमेज URL *</label>
+                  <input type="text" id="workInputImage" required placeholder="assets/images/project-road.svg" value="assets/images/project-road.svg">
+                </div>
+                <div class="form-group">
+                  <label>किंवा संगणक/मोबाईलमधून फोटो निवडा (Upload):</label>
+                  <input type="file" id="workInputImageFile" accept="image/*">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label>कामाची सविस्तर माहिती (Description) *</label>
+                <textarea id="workInputDesc" rows="2" required placeholder="कामाचा सविस्तर तपशील लिहा..."></textarea>
+              </div>
+
+              <div style="display:flex; gap:0.5rem; justify-content:flex-end;">
+                <button type="button" class="btn btn-sm btn-outline-primary" onclick="document.getElementById('workEditFormContainer').style.display='none';">रद्द करा</button>
+                <button type="submit" class="btn btn-sm btn-primary" id="workFormSubmitBtn">विकासकाम सेव्ह करा</button>
+              </div>
+            </form>
+          </div>
+
+          <div id="adminWorksList" style="max-height: 300px; overflow-y: auto; padding-right: 0.35rem; margin-bottom: 2rem;"></div>
+
+          <hr style="border:none; border-top:1px solid var(--border-color); margin: 1.5rem 0;">
+
+          <!-- 3. Village Development Photo Gallery Management -->
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.9rem; flex-wrap:wrap; gap:0.6rem;">
+            <div>
+              <h4 style="font-size:1.15rem; color:var(--primary); font-weight:800; margin:0;">📸 विकासकामे फोटो गॅलरी (Village Development Gallery)</h4>
+              <p style="font-size:0.82rem; color:var(--gray-medium); margin:0.2rem 0 0;">गॅलरीमध्ये नवीन विकासकाम फोटो जोडा, मथळा बदला किंवा फोटो काढून टाका.</p>
+            </div>
+            <button type="button" class="btn btn-sm btn-green" onclick="openGalleryAddForm()">
+              ➕ नवीन फोटो जोडा (Add Photo)
+            </button>
+          </div>
+
+          <div class="admin-form-container" id="galleryEditFormContainer" style="display:none; border-left: 4px solid var(--green); margin-bottom: 1.25rem;">
+            <h4 id="galleryFormTitle" style="font-size:1.05rem; font-weight:800; color:var(--primary); margin-bottom:0.85rem;">
+              ➕ गॅलरीमध्ये नवीन फोटो जोडा
+            </h4>
+            <form id="galleryEditForm">
+              <input type="hidden" id="galleryFormIdInput">
+              <div class="form-group">
+                <label>फोटो मथळा / माहिती (Photo Caption) *</label>
+                <input type="text" id="galleryInputCaption" required placeholder="उदा. प्रभाग १ नवीन सिमेंट रस्ता लोकार्पण">
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>फोटो पाथ किंवा URL *</label>
+                  <input type="text" id="galleryInputImage" required placeholder="assets/images/project-road.svg" value="assets/images/project-road.svg">
+                </div>
+                <div class="form-group">
+                  <label>किंवा नवीन फोटो अपलोड करा (Upload Photo):</label>
+                  <input type="file" id="galleryInputImageFile" accept="image/*">
+                </div>
+              </div>
+              <div style="display:flex; gap:0.5rem; justify-content:flex-end;">
+                <button type="button" class="btn btn-sm btn-outline-primary" onclick="document.getElementById('galleryEditFormContainer').style.display='none';">रद्द करा</button>
+                <button type="submit" class="btn btn-sm btn-primary" id="galleryFormSubmitBtn">फोटो सेव्ह करा</button>
+              </div>
+            </form>
+          </div>
+
+          <div id="adminGalleryList" style="max-height: 280px; overflow-y: auto; padding-right: 0.35rem;"></div>
+        </div>
+
+        <!-- Tab 3: Village Stats & Info -->
+        <div class="admin-tab-content-pane" id="tabStats">
+          <h4 style="font-size:1.15rem; color:var(--primary); font-weight:800; margin-bottom:0.4rem;">
+            गाव सांख्यिकी व सूचना पट्टी संपादन
+          </h4>
+          <p style="font-size:0.82rem; color:var(--gray-medium); margin-bottom:1.25rem;">
+            गावाची लोकसंख्या, प्रभाग, नळ जोडणी आकडेवारी आणि फिरती सूचना पट्टी बदला.
+          </p>
+
+          <form id="adminStatsForm">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>ग्रामपंचायतीचे नाव:</label>
+                <input type="text" id="adminInputPanchayatName" required>
+              </div>
+              <div class="form-group">
+                <label>टॅगलाईन (Tagline):</label>
+                <input type="text" id="adminInputTagline" required>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>लोकसंख्या (Population):</label>
+                <input type="text" id="adminInputPop" required placeholder="उदा. ४,८५०+">
+              </div>
+              <div class="form-group">
+                <label>प्रभाग संख्या (Wards):</label>
+                <input type="text" id="adminInputWards" required placeholder="उदा. ७">
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>नळ जोडणी (Water Connection %):</label>
+                <input type="text" id="adminInputWater" required placeholder="उदा. १००%">
+              </div>
+              <div class="form-group">
+                <label>सक्रिय योजना संख्या:</label>
+                <input type="text" id="adminInputSchemesCount" required placeholder="उदा. २०+">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>स्क्रोलिंग सूचना पट्टी मजकूर (Announcement Ticker):</label>
+              <textarea id="adminInputTicker" rows="3" required placeholder="गावातील नागरिकांसाठी चालू सूचना..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="margin-top:0.5rem;">
+              आकडेवारी व सूचना सेव्ह करा (Save Info)
+            </button>
+          </form>
+        </div>
+
+        <!-- Tab 4: Security & Password Management -->
+        <div class="admin-tab-content-pane" id="tabSecurity">
+          <div style="max-width:540px; margin: 0 auto;">
+            <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.4rem;">
+              <span style="font-size:1.6rem;">🔐</span>
+              <div>
+                <h4 style="font-size:1.15rem; color:var(--primary); font-weight:800; margin:0;">
+                  प्रशासक पासवर्ड व्यवस्थापन (Admin Password Management)
+                </h4>
+                <p style="font-size:0.82rem; color:var(--gray-medium); margin:0;">
+                  केवळ अधिकृत व्यक्तीच वेबसाइट माहिती संपादित करू शकतात.
+                </p>
+              </div>
+            </div>
+
+            <div class="admin-form-container" style="margin-top:1.25rem; background:#fff; border:1px solid var(--border-color); border-radius:var(--radius-md); padding:1.5rem; box-shadow:var(--shadow-sm);">
+              <form id="adminChangePasswordForm">
+                <div class="form-group" style="margin-bottom:1rem;">
+                  <label for="currentAdminPassword" style="font-weight:600; font-size:0.88rem; display:block; margin-bottom:0.35rem;">
+                    सध्याचा पासवर्ड (Current Password) *
+                  </label>
+                  <input type="password" id="currentAdminPassword" required placeholder="सध्याचा पासवर्ड प्रविष्ट करा" style="width:100%; padding:0.6rem 0.85rem; border:1px solid var(--border-color); border-radius:var(--radius-sm);" autocomplete="current-password">
+                </div>
+
+                <div class="form-group" style="margin-bottom:1rem;">
+                  <label for="newAdminPassword" style="font-weight:600; font-size:0.88rem; display:block; margin-bottom:0.35rem;">
+                    नवीन पासवर्ड (New Password) *
+                  </label>
+                  <input type="password" id="newAdminPassword" required placeholder="किमान ४ अक्षरे किंवा अंकांचा नवीन पासवर्ड" minlength="4" style="width:100%; padding:0.6rem 0.85rem; border:1px solid var(--border-color); border-radius:var(--radius-sm);" autocomplete="new-password">
+                </div>
+
+                <div class="form-group" style="margin-bottom:1.25rem;">
+                  <label for="confirmAdminPassword" style="font-weight:600; font-size:0.88rem; display:block; margin-bottom:0.35rem;">
+                    नवीन पासवर्ड पुन्हा टाका (Confirm New Password) *
+                  </label>
+                  <input type="password" id="confirmAdminPassword" required placeholder="नवीन पासवर्डची पुष्टी करा" minlength="4" style="width:100%; padding:0.6rem 0.85rem; border:1px solid var(--border-color); border-radius:var(--radius-sm);" autocomplete="new-password">
+                </div>
+
+                <div id="passwordChangeAlert" style="display:none; padding:0.65rem 0.95rem; border-radius:var(--radius-sm); font-size:0.85rem; margin-bottom:1rem; font-weight:500;"></div>
+
+                <div style="display:flex; gap:0.75rem; align-items:center; flex-wrap:wrap;">
+                  <button type="submit" class="btn btn-primary" id="btnSubmitChangePassword">
+                    💾 पासवर्ड बदला (Update Password)
+                  </button>
+                  <button type="button" class="btn btn-outline-primary btn-sm" id="btnToggleShowPasswords">
+                    👁️ पासवर्ड दाखवा / लपवा
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <div style="margin-top:1.5rem; padding:1rem 1.25rem; background:#f0fdf4; border:1px solid #86efac; border-radius:var(--radius-md);">
+              <h5 style="color:#166534; font-weight:700; margin-bottom:0.3rem; font-size:0.9rem;">
+                🛡️ सुरक्षा सूचना (Security Note):
+              </h5>
+              <ul style="font-size:0.82rem; color:#14532d; margin:0; padding-left:1.2rem; line-height:1.5;">
+                <li>नवीन पासवर्ड बदलल्यास तो ब्राऊझरमध्ये त्वरित सुरक्षित सेव्ह होतो.</li>
+                <li>काम संपल्यानंतर फ्लोटिंग टूलबारवरील <strong>'🚪 बाहेर पडा (Logout)'</strong> वर क्लिक करा, जेणेकरून सामान्य वापरकर्त्यांना संपादन बटणे दिसणार नाहीत.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 5: Backup & Reset -->
+        <div class="admin-tab-content-pane" id="tabBackup">
+          <h4 style="font-size:1.15rem; color:var(--primary); font-weight:800; margin-bottom:0.4rem;">
+            डेटा बॅकअप, रिस्टोअर व पूर्ववत प्रणाली
+          </h4>
+          <p style="font-size:0.82rem; color:var(--gray-medium); margin-bottom:1.5rem;">
+            वेबसाइटवरील सर्व योजना व पदाधिकाऱ्यांचा डेटा सुरक्षित ठेवण्यासाठी बॅकअप घ्या किंवा मूळ स्थितीत आणा.
+          </p>
+
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.25rem;">
+            <div class="fact-box" style="border-left-color:var(--green);">
+              <h4>📥 संपूर्ण डेटा डाऊनलोड करा (Export JSON)</h4>
+              <p style="font-size:0.82rem; color:var(--gray-dark); margin:0.5rem 0 1rem; font-weight:normal;">
+                केलेले सर्व बदल (सरपंच, उपसरपंच, योजना) JSON फाईलच्या स्वरूपात तुमच्या संगणकावर सुरक्षित सेव्ह करा.
+              </p>
+              <button class="btn btn-sm btn-green" id="btnExportBackupData">
+                बॅकअप डाऊनलोड करा 📥
+              </button>
+            </div>
+
+            <div class="fact-box" style="border-left-color:var(--blue);">
+              <h4>📤 बॅकअप फाईल अपलोड करा (Import JSON)</h4>
+              <p style="font-size:0.82rem; color:var(--gray-dark); margin:0.5rem 0 1rem; font-weight:normal;">
+                यापूर्वी डाऊनलोड केलेली JSON बॅकअप फाईल अपलोड करून वेबसाइट डेटा रिस्टोअर करा.
+              </p>
+              <input type="file" id="adminImportFileInput" accept=".json" style="display:none;">
+              <button class="btn btn-sm btn-primary" id="btnImportBackupData">
+                बॅकअप फाईल निवडा 📤
+              </button>
+            </div>
+          </div>
+
+          <div style="margin-top:2rem; padding:1.25rem; background:#fee2e2; border-radius:var(--radius-md); border:1px solid #fca5a5;">
+            <h4 style="color:#b91c1c; font-weight:800; font-size:0.95rem;">⚠️ फॅक्टरी रिसेट (Reset to Defaults)</h4>
+            <p style="font-size:0.82rem; color:#7f1d1d; margin:0.4rem 0 0.85rem;">
+              केलेले सर्व बदल काढून वेबसाइट मूळ सुरुवातीच्या स्थितीत आणायची असल्यास खालील बटण दाबा.
+            </p>
+            <button class="btn btn-sm btn-outline-primary" style="background:#dc2626; color:#fff; border-color:#dc2626;" id="btnResetFactoryDefaults">
+              🔄 मूळ डीफॉल्ट डेटावर पूर्ववत करा (Reset All)
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+        <button type="button" class="btn btn-sm btn-outline-primary" style="color:#dc2626; border-color:#dc2626;" id="btnAdminDashboardLogout">
+          🚪 लॉगआउट करा (Logout &amp; Home)
+        </button>
+        <button type="button" class="btn btn-sm btn-primary modal-close-btn">
+          डॅशबोर्ड बंद करा (Done)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/translations.js?v=20261209"></script>
+  <script src="js/admin.js?v=20261209"></script>
+  <script src="js/app.js?v=20261209"></script>
+</body>
+</html>

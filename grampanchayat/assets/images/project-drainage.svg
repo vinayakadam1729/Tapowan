@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="skyDr" x1="0%" y1="0%" x2="0%" y2="1"><stop offset="0%" stop-color="#bae6fd"/><stop offset="100%" stop-color="#f1f5f9"/></linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#skyDr)"/>
+  <!-- Village houses background -->
+  <rect x="50" y="160" width="100" height="70" fill="#fed7aa"/>
+  <polygon points="100,120 40,160 160,160" fill="#c2410c"/>
+  <rect x="420" y="150" width="120" height="80" fill="#e0e7ff"/>
+  <polygon points="480,110 410,150 550,150" fill="#4338ca"/>
+
+  <!-- Clean Concrete Road -->
+  <rect x="0" y="230" width="600" height="170" fill="#94a3b8"/>
+  <line x1="0" y1="315" x2="600" y2="315" stroke="#ffffff" stroke-width="4" stroke-dasharray="20,15"/>
+
+  <!-- Underground RCC Box Drainage Section Cut / Inspection Chambers -->
+  <rect x="0" y="360" width="600" height="40" fill="#475569"/>
+  <!-- Manhole / Inspection Chamber covers -->
+  <ellipse cx="150" cy="375" rx="35" ry="12" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="125" y1="375" x2="175" y2="375" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="150" y1="365" x2="150" y2="385" stroke="#cbd5e1" stroke-width="2"/>
+
+  <ellipse cx="450" cy="375" rx="35" ry="12" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="425" y1="375" x2="475" y2="375" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="450" y1="365" x2="450" y2="385" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Green Dustbins / Solid Waste collection -->
+  <g transform="translate(480, 240)">
+    <rect x="0" y="15" width="28" height="40" rx="4" fill="#15803d"/>
+    <rect x="-3" y="10" width="34" height="6" rx="2" fill="#166534"/>
+    <text x="14" y="38" font-family="sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">ओला</text>
+  </g>
+  <g transform="translate(520, 240)">
+    <rect x="0" y="15" width="28" height="40" rx="4" fill="#1d4ed8"/>
+    <rect x="-3" y="10" width="34" height="6" rx="2" fill="#1e40af"/>
+    <text x="14" y="38" font-family="sans-serif" font-size="8" font-weight="bold" fill="#ffffff" text-anchor="middle">सुका</text>
+  </g>
+
+  <!-- Project Tag Banner -->
+  <rect x="15" y="15" width="260" height="34" rx="6" fill="#0d2b45" opacity="0.9"/>
+  <text x="25" y="38" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ffffff">भूमिगत सांडपाणी व घनकचरा प्रकल्प</text>
+</svg>
